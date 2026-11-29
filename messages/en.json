@@ -238,6 +238,19 @@
 			"title": "MN Covert"
 		}
 	},
+	"EXTRAKT": {
+		"Content": {
+			"Download": {
+				"codeberg": "Source on Codeberg",
+				"heading": "I'm sleepy",
+				"text": "Come back tomorrow."
+			}
+		},
+		"Head": {
+			"description": "Marathon. Surprise.",
+			"title": "MN Extrakt"
+		}
+	},
 	"FONT": {
 		"Alignment": {
 			"center": "Center",

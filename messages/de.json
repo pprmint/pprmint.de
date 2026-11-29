@@ -238,6 +238,19 @@
 			"title": "MN Covert"
 		}
 	},
+	"EXTRAKT": {
+		"Content": {
+			"Download": {
+				"codeberg": "Quelle auf Codeberg",
+				"heading": "Bin müde",
+				"text": "Gibt's morgen."
+			}
+		},
+		"Head": {
+			"description": "Marathon. Welch Überraschung.",
+			"title": "MN Extrakt"
+		}
+	},
 	"FONT": {
 		"Alignment": {
 			"center": "Zentriert",
