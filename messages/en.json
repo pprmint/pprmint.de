@@ -240,14 +240,19 @@
 	},
 	"EXTRAKT": {
 		"Content": {
+			"credit": "Graphics made by <Link>Funz</Link>.",
+			"Tester": {
+				"heading": "Your keyboard's been waiting for this",
+				"text": "Try it out here. SCREAMING is highly recommended."
+			},
 			"Download": {
-				"codeberg": "Source on Codeberg",
-				"heading": "I'm sleepy",
-				"text": "Come back tomorrow."
+				"codeberg": "Get the source",
+				"heading": "Let it all out",
+				"text": "Give Caps Lock a reason to live."
 			}
 		},
 		"Head": {
-			"description": "Marathon. Surprise.",
+			"description": "Very Marathon.",
 			"title": "MN Extrakt"
 		}
 	},
@@ -261,7 +266,8 @@
 		"Axis": {
 			"slnt": "Slant",
 			"wdth": "Width",
-			"wght": "Weight"
+			"wght": "Weight",
+			"YOPQ": "Thin stroke"
 		},
 		"characterVariants": "Character variants",
 		"Features": {

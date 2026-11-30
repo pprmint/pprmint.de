@@ -146,10 +146,10 @@ export default function Things() {
 				<ThingCycle
 					items={[
 						{
-							alt: "MN Varia",
-							link: "/fonts/varia",
-							src: "/api/assets/file/MNVaria_Thumbnail.png",
-							bg: "bg-neutral-950",
+							alt: "MN Extrakt",
+							link: "/fonts/extrakt",
+							src: "/api/assets/file/MNExtrakt_Thumbnail.png",
+							bg: "bg-[#ADFF61]",
 						},
 						{
 							alt: "MN Celesta",
@@ -164,16 +164,16 @@ export default function Things() {
 				<ThingCycle
 					items={[
 						{
+							alt: "MN Varia",
+							link: "/fonts/varia",
+							src: "/api/assets/file/MNVaria_Thumbnail.png",
+							bg: "bg-neutral-950",
+						},
+						{
 							alt: "MN Markow",
 							link: "/fonts/markow",
 							src: "/api/assets/file/MNMarkow_Thumbnail.svg",
 							bg: "bg-[#282c58]",
-						},
-						{
-							alt: "MN Covert",
-							link: "/fonts/covert",
-							src: "/api/assets/file/MNCovert_Thumbnail.webp",
-							bg: "bg-white",
 						},
 					]}
 					sizes="(max-width: 1280px) 50vw, 33vw"

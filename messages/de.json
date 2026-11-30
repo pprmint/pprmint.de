@@ -240,14 +240,19 @@
 	},
 	"EXTRAKT": {
 		"Content": {
+			"credit": "Grafiken von <Link>Funz</Link>.",
+			"Tester": {
+				"heading": "Deine Tastatur freut sich schon",
+				"text": "Probier's hier aus. SCHREIEN wird ausdrücklich empfohlen."
+			},
 			"Download": {
-				"codeberg": "Quelle auf Codeberg",
-				"heading": "Bin müde",
-				"text": "Gibt's morgen."
+				"codeberg": "Zur Quelle",
+				"heading": "Lass es raus",
+				"text": "Gib der Feststelltaste einen Lebenszweck."
 			}
 		},
 		"Head": {
-			"description": "Marathon. Welch Überraschung.",
+			"description": "Very Marathon.",
 			"title": "MN Extrakt"
 		}
 	},
@@ -261,7 +266,8 @@
 		"Axis": {
 			"slnt": "Neigung",
 			"wdth": "Breite",
-			"wght": "Gewicht"
+			"wght": "Gewicht",
+			"YOPQ": "Vertikale Strichstärke"
 		},
 		"characterVariants": "Zeichenvarianten",
 		"Features": {

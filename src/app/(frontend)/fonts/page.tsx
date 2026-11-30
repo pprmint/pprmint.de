@@ -9,6 +9,7 @@ import { MintTriangles } from "@/fonts/MintTriangles/MintTriangles";
 import FontSection from "./FontSection";
 import { MNCovert } from "@/fonts/MNCovert/MNCovert";
 import { MNMarkow } from "@/fonts/MNMarkow/MNMarkow";
+import { MNExtrakt } from "@/fonts/MNExtrakt/MNExtrakt";
 
 export async function generateMetadata() {
 	const t = await getTranslations("FONTS");
@@ -24,6 +25,21 @@ export default async function Page() {
 		<>
 			<Title title={t("Head.title")} description={t("Head.description")} />
 			<main className="max-w-8xl mx-auto sm:px-6 md:px-9 lg:px-12 xl:px-20">
+				<FontSection
+					name="MN Extrakt"
+					font={MNExtrakt}
+					link="/fonts/extrakt"
+					variable
+					styles={[
+						{
+							tag: "YOPQ",
+							steps: [-50, 0],
+							initial: 0
+						},
+					]}
+				>
+					Recommended Action: PANIC! NOW!!
+				</FontSection>
 				<FontSection
 					name="MN Markow"
 					font={MNMarkow}
