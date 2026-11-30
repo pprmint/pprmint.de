@@ -31,7 +31,7 @@ export default function Slider({ label, value, unit, onValueChange, min, max, st
 					style={{ transition: "inset 75ms, margin-inline 75ms, left 0s, right 0s" }}
 				/>
 			</RadixSlider.Track>
-			<RadixSlider.Thumb className="block h-7 group-hover/slider:h-9 w-px group-hover/slider:w-1 active:w-1 bg-neutral-950 dark:bg-white outline-hidden focus-visible:outline-hidden duration-75" />
+			<RadixSlider.Thumb className="block h-7 group-hover/slider:h-9 w-px group-hover/slider:w-1 active:w-1 bg-neutral-950 dark:bg-white outline-hidden focus-visible:outline-hidden duration-75 focus-visible:bg-green focus-visible:animate-focus-outline" />
 		</RadixSlider.Root>
 	);
 }
