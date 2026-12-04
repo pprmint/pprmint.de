@@ -96,33 +96,14 @@ export default async function GallerySuspense({
 		sort: "-date",
 	});
 
-	const allArtworks = await payload.count({
-		collection: "mina",
-	});
-
 	return (
 		<div className="sm:border-x border-black/5 dark:border-white/5">
 			{artworks !== null && (
 				<>
-					<div className="2xl:flex w-full border-t border-black/5 dark:border-white/5">
-						<Filters
-							nsfw={nsfw}
-							refs={refs}
-							artist={artist}
-							artists={artists}
-							outfit={outfit}
-							outfits={outfits}
-						/>
-						<div className="flex items-center border-t 2xl:border-t-0 border-black/5 dark:border-white/5">
-							<div className="text-sm grow px-3">
-								{t("Content.Artworks.showingArtworks", {
-									shown: artworks.totalDocs,
-									total: allArtworks.totalDocs,
-								})}
-							</div>
-							<div className="border-l border-black/5 dark:border-white/5">
-								<Stats />
-							</div>
+					<div className="sm:grid sm:grid-cols-2 lg:flex w-full border-t border-black/5 dark:border-white/5">
+						<Filters refs={refs} artist={artist} artists={artists} outfit={outfit} outfits={outfits} />
+						<div className="ml-auto sm:border-l border-black/5 dark:border-white/5">
+							<Stats />
 						</div>
 					</div>
 					{artworks.docs.length == 0 ? <OutOfBounds /> : <Gallery artworks={artworks} page={p} />}

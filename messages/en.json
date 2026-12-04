@@ -556,14 +556,6 @@
 				"text5": "Non-exhaustive list. There may be even more rancid stuff out there, their existence unbeknownst to me. I'd like to keep it that way, so keep those out of my sight.",
 				"text6": "Please also avoid any religious or political symbols and references."
 			},
-			"NSFW": {
-				"accept": "I accept.",
-				"cancel": "Nevermind.",
-				"text1": "Ticking this box will reveal artwork that may be suggestive, lewd or sexually explicit.",
-				"text2": "By proceeding, you confirm that you are at least 18 years old or have reached the age of majority in your jurisdiction.",
-				"text3": "If you're under the age of 18, please close this pop-up.",
-				"title": "Are you sure?"
-			},
 			"Outfits": {
 				"back": "Back",
 				"credit": "References were drawn by <Link>Layer (@TenHeavenly)</Link>.",

@@ -556,14 +556,6 @@
 				"text5": "Die obige Aufzählung ist nicht allumfassend. Da draußen gibt's sicherlich noch ekligeres Zeugs, von dem ich noch nichts weiß. Dabei kann es gerne bleiben, also verschone mich damit.",
 				"text6": "Verzichte bitte auch auf religiöse oder politische Symbole und Anspielungen."
 			},
-			"NSFW": {
-				"accept": "Ich bestätige.",
-				"cancel": "Lieber nicht.",
-				"text1": "Durch das Ankreuzen dieses Kästchens werden Kunstwerke angezeigt, die anzüglich oder sexuell explizit sein können.",
-				"text2": "Indem du fortfährst bestätigst du, dass du mindestens 18 Jahre alt bist oder das Alter der Volljährigkeit in deiner Gerichtsbarkeit erreicht hast.",
-				"text3": "Solltest du unter 18 Jahre alt sein, schließe bitte dieses Pop-up.",
-				"title": "Bist du sicher?"
-			},
 			"Outfits": {
 				"back": "Rückseite",
 				"credit": "Referenzen wurden von <Link>Layer (@TenHeavenly)</Link> gezeichnet.",
