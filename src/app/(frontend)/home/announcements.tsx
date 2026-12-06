@@ -19,7 +19,7 @@ export default function Announcements({ data }: { data: PaginatedDocs<Announceme
 	const format = useFormatter();
 	const [current, setCurrent] = useState(0);
 	const [direction, setDirection] = useState(1);
-	
+
 	const handleNext = () => {
 		setDirection(1);
 		requestAnimationFrame(() => {
@@ -36,9 +36,11 @@ export default function Announcements({ data }: { data: PaginatedDocs<Announceme
 
 	return (
 		<section className="w-full max-w-8xl sm:px-6 md:px-9 lg:px-12 xl:px-20 mx-auto overflow-x-clip">
-			<div className="text-center sm:border-x border-black/5 dark:border-white/5 pt-12 pb-3"><h2>{t("Content.News.heading")}</h2></div>
+			<div className="text-center sm:border-x border-black/5 dark:border-white/5 pt-12 pb-3">
+				<h2>{t("Content.News.heading")}</h2>
+			</div>
 			<div className="grid grid-cols-2 border-x border-black/5 dark:border-white/5 items-center">
-				<div className="relative order-2 lg:order-1 flex col-span-2 lg:col-span-1 flex-col justify-center lg:border-r border-black/5 dark:border-white/5 h-full w-full lg:aspect-video bg-white/25 dark:bg-neutral-950/25">
+				<div className="relative order-2 lg:order-1 flex col-span-2 lg:col-span-1 flex-col justify-center lg:border-r border-black/5 dark:border-white/5 h-full w-full lg:aspect-video lg:overflow-hidden bg-white/25 dark:bg-neutral-950/25">
 					<div className="relative h-full overflow-auto p-6 xl:p-9 pb-0 lg:border-t border-black/5 dark:border-white/5">
 						<AnimatePresence mode="wait">
 							<m.div
@@ -80,8 +82,8 @@ export default function Announcements({ data }: { data: PaginatedDocs<Announceme
 						</AnimatePresence>
 					</div>
 					<div className="hidden lg:block lg:absolute top-px w-full h-6 xl:h-9 bg-linear-to-b from-white dark:from-neutral-950" />
-					<div className="hidden lg:block lg:absolute bottom-12 w-full h-6 xl:h-9 bg-linear-to-t from-white dark:from-neutral-950" />
-					<div className="h-12 border-y border-black/5 dark:border-white/5">
+					<div className="hidden lg:block lg:absolute bottom-12.5 w-full h-6 xl:h-9 bg-linear-to-t from-white dark:from-neutral-950" />
+					<div className="h-12.5 border-y border-black/5 dark:border-white/5">
 						<div className="flex h-12">
 							<AnimatePresence mode="wait">
 								<m.div
@@ -131,75 +133,66 @@ export default function Announcements({ data }: { data: PaginatedDocs<Announceme
 									)}
 								</m.div>
 							</AnimatePresence>
-							<div className="relative flex w-24 ml-auto border-l border-black/5 dark:border-white/5 divide-x divide-neutral-50/5">
-								<Button size="full" onClick={handleNext}>
-									<AnimatePresence mode="wait">
-										<m.div key={data.docs[current].id}>
-											<m.div
-												initial={{ x: "100%" }}
-												exit={{
-													x: direction > 0 ? "0%" : "100%",
-													transition: { ease: "easeOut", duration: 0.2 },
-												}}
-												className="absolute top-0 inset-0 flex items-center justify-center"
-											>
-												<ChevronLeft className="group-hover:stroke-current group-hover:stroke-[1.8]" />
+							<div className="relative flex ml-auto border-l border-black/5 dark:border-white/5">
+								<div className="w-12">
+									<Button size="full" onClick={handleNext}>
+										<AnimatePresence mode="wait">
+											<m.div key={data.docs[current].id}>
+												<m.div
+													initial={{ x: "100%" }}
+													exit={{
+														x: direction > 0 ? "0%" : "100%",
+														transition: { ease: "easeOut", duration: 0.2 },
+													}}
+													className="absolute top-0 inset-0 flex items-center justify-center"
+												>
+													<ChevronLeft className="group-hover:stroke-current group-hover:stroke-[1.8]" />
+												</m.div>
+												<m.div
+													exit={{
+														x: direction > 0 ? "-100%" : "0%",
+														transition: { ease: "easeOut", duration: 0.2 },
+													}}
+													className="absolute top-0 inset-0 flex items-center justify-center"
+												>
+													<ChevronLeft className="group-hover:stroke-current group-hover:stroke-[1.8]" />
+												</m.div>
 											</m.div>
-											<m.div
-												exit={{
-													x: direction > 0 ? "-100%" : "0%",
-													transition: { ease: "easeOut", duration: 0.2 },
-												}}
-												className="absolute top-0 inset-0 flex items-center justify-center"
-											>
-												<ChevronLeft className="group-hover:stroke-current group-hover:stroke-[1.8]" />
+										</AnimatePresence>
+									</Button>
+								</div>
+								<div className="font-mono w-12 text-center leading-11.5">
+									<span>
+										{current + 1}/{data.limit}
+									</span>
+								</div>
+								<div className="w-12">
+									<Button size="full" onClick={handlePrevious}>
+										<AnimatePresence mode="wait">
+											<m.div key={data.docs[current].id}>
+												<m.div
+													initial={{ x: "-100%" }}
+													exit={{
+														x: direction < 0 ? "0%" : "-100%",
+														transition: { ease: "easeOut", duration: 0.2 },
+													}}
+													className="absolute top-0 inset-0 flex items-center justify-center"
+												>
+													<ChevronRight className="group-hover:stroke-current group-hover:stroke-[1.8]" />
+												</m.div>
+												<m.div
+													exit={{
+														x: direction < 0 ? "100%" : "0%",
+														transition: { ease: "easeOut", duration: 0.2 },
+													}}
+													className="absolute top-0 inset-0 flex items-center justify-center"
+												>
+													<ChevronRight className="group-hover:stroke-current group-hover:stroke-[1.8]" />
+												</m.div>
 											</m.div>
-										</m.div>
-									</AnimatePresence>
-								</Button>
-								<Button size="full" onClick={handlePrevious}>
-									<AnimatePresence mode="wait">
-										<m.div key={data.docs[current].id}>
-											<m.div
-												initial={{ x: "-100%" }}
-												exit={{
-													x: direction < 0 ? "0%" : "-100%",
-													transition: { ease: "easeOut", duration: 0.2 },
-												}}
-												className="absolute top-0 inset-0 flex items-center justify-center"
-											>
-												<ChevronRight className="group-hover:stroke-current group-hover:stroke-[1.8]" />
-											</m.div>
-											<m.div
-												exit={{
-													x: direction < 0 ? "100%" : "0%",
-													transition: { ease: "easeOut", duration: 0.2 },
-												}}
-												className="absolute top-0 inset-0 flex items-center justify-center"
-											>
-												<ChevronRight className="group-hover:stroke-current group-hover:stroke-[1.8]" />
-											</m.div>
-										</m.div>
-									</AnimatePresence>
-								</Button>
-								<m.div
-									className="absolute -bottom-px bg-neutral-950 dark:bg-white h-px"
-									style={{
-										width: `${100 / data.docs.length}%`,
-										left: `${current * (100 / data.docs.length)}%`,
-									}}
-									animate={{
-										left: `${current * (100 / data.docs.length)}%`,
-										transition: { type: "spring", duration: 0.2, bounce: 0 },
-									}}
-									exit={{
-										left:
-											direction < 0
-												? `${((current + 1) % data.docs.length) * (100 / data.docs.length)}%`
-												: `${((current - 1 + data.docs.length) % data.docs.length) * (100 / data.docs.length)}%`,
-										transition: { type: "spring", duration: 0.2, bounce: 0 },
-									}}
-								/>
+										</AnimatePresence>
+									</Button>
+								</div>
 							</div>
 						</div>
 					</div>
