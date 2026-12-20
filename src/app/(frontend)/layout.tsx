@@ -63,7 +63,6 @@ export default async function RootLayout({ children }: { children: React.ReactNo
 						<NextIntlClientProvider messages={messages}>
 							<NavbarProvider>
 								<TooltipProvider>
-									<NavBar />
 									<TransitionProvider>
 										<Toast />
 										{children}

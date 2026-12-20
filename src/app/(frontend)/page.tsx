@@ -5,6 +5,8 @@ import { getLocale, getTranslations } from "next-intl/server";
 
 import Logo from "@/components/Logo";
 import { MotionProps } from "motion/react";
+import FadingImage from "@/components/ui/FadingImage";
+import Link from "next/link";
 
 export async function generateMetadata() {
 	const t = await getTranslations("HOME");
@@ -42,40 +44,70 @@ export default async function Page() {
 	});
 
 	return (
-		<main className="relative h-screen max-h-svh grid grid-cols-2 grid-rows-2">
-			<m.div
-				initial={{ borderWidth: 0 }}
-				animate={{
-					borderWidth: 1,
-					transition: {
-						delay: 1,
-					},
-				}}
-				className="absolute top-1/2 left-1/2 -translate-1/2 text-neutral-950 dark:text-white w-82 px-10 pt-3.5 bg-white dark:bg-neutral-950 border border-neutral-50 dark:border-neutral-900 aspect-3/1"
-			>
-				<Logo className="w-full h-auto" />
+		<main className="relative h-screen max-h-svh grid grid-cols-2 grid-rows-2 overflow-clip">
+			<m.div {...quadrant(1)} className="group relative mt-auto ml-auto overflow-hidden">
+				<Link href="/graphics">
+					<FadingImage
+						hideSpinner
+						loading="eager"
+						src="/api/assets/file/pimples_2_f384bee54b.webp"
+						alt=""
+						width={2000}
+						height={2000}
+						sizes="50vw"
+						className="absolute w-1/2-screen max-w-1/2-screen h-1/2-screen object-cover bottom-0 right-0 saturate-0 group-hover:saturate-100"
+						style={{ transition: "opacity 0.4s, filter 0.1s" }}
+					/>
+				</Link>
 			</m.div>
-			<m.div
-				{...quadrant(1)}
-				className="flex justify-center items-center mt-auto ml-auto border-r border-b border-neutral-50 dark:border-neutral-900 px-3 py-2 font-black text-3xl"
-			>
-				GRAPHICS
+			<m.div {...quadrant(1.1)} className="group relative mt-auto overflow-hidden">
+				<Link href="/fonts">
+					<FadingImage
+						hideSpinner
+						loading="eager"
+						src="/api/assets/file/MNExtrakt_Slide_3.webp"
+						alt=""
+						width={2290}
+						height={2290}
+						sizes="50vw"
+						className="absolute w-1/2-screen max-w-1/2-screen h-1/2-screen object-cover bottom-0 left-0 saturate-0 group-hover:saturate-100"
+						style={{ transition: "opacity 0.4s, filter 0.1s" }}
+					/>
+				</Link>
 			</m.div>
-			<m.div
-				{...quadrant(1.1)}
-				className="flex justify-center items-center mt-auto border-b border-neutral-50 dark:border-neutral-900 px-3 py-2 font-black text-3xl"
-			>
-				FONTS
-			</m.div>
-			<m.div
-				{...quadrant(1.2)}
-				className="flex justify-center items-center ml-auto border-r border-neutral-50 dark:border-neutral-900 px-3 py-2 font-black text-3xl"
-			>
-				PHOTOS
-			</m.div>
-			<m.div {...quadrant(1.3)} className="flex justify-center items-center px-3 py-2 font-black text-3xl">
-				MINA
-			</m.div>
+			<Link href="/photos">
+				<m.div {...quadrant(1.2)} className="group relative ml-auto overflow-hidden">
+					<FadingImage
+						hideSpinner
+						loading="eager"
+						src="/api/photos/file/IMG_2148.JPG"
+						alt=""
+						width={1920}
+						height={1280}
+						sizes="50vw"
+						className="absolute w-1/2-screen max-w-1/2-screen h-1/2-screen object-cover top-0 right-0 saturate-0 group-hover:saturate-100"
+						style={{ transition: "opacity 0.4s, filter 0.1s" }}
+					/>
+				</m.div>
+			</Link>
+			<Link href="/mina">
+				<m.div {...quadrant(1.3)} className="group relative overflow-hidden">
+					<FadingImage
+						hideSpinner
+						loading="eager"
+						src="/api/artwork/file/mi_nekomimi_1ee36c3cba.webp"
+						alt=""
+						width={3840}
+						height={2160}
+						sizes="50vw"
+						className="absolute w-1/2-screen max-w-1/2-screen h-1/2-screen object-cover saturate-0 group-hover:saturate-100"
+						style={{ transition: "opacity 0.4s, filter 0.1s" }}
+					/>
+				</m.div>
+			</Link>
+			<div className="absolute top-1/2 left-1/2 -translate-1/2 text-neutral-950 dark:text-white w-82 px-10 pt-3.5 bg-white dark:bg-neutral-950 aspect-3/1">
+				<Logo />
+			</div>
 		</main>
 	);
 }
