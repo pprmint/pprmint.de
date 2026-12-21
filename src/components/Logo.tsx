@@ -8,10 +8,19 @@ function Logo({ className }: { className?: string }) {
 	const { resolvedTheme } = useTheme();
 
 	const text: Variants = {
-		hidden: {},
+		hidden: {
+			x: 100,
+		},
 		visible: {
+			x: 0,
 			transition: {
-				delayChildren: stagger(0.04, { startDelay: 1.1 }),
+				x: {
+					duration: 1,
+					delay: 1,
+					type: "spring",
+					bounce: 0,
+				},
+				delayChildren: stagger(0.05, { startDelay: 1 }),
 			},
 		},
 	};
@@ -48,7 +57,7 @@ function Logo({ className }: { className?: string }) {
 				scale: 1,
 				rotate: 0,
 				transition: {
-					duration: 1.1,
+					duration: 1,
 					ease: [0.3, 0, 0, 1],
 				},
 			}}
@@ -96,7 +105,7 @@ function Logo({ className }: { className?: string }) {
 				animate={{
 					transform: "translate(0)",
 					transition: {
-						ease: [0.35, 0, 0, 1],
+						ease: [0.35, 0, 0.1, 1],
 						duration: 1.3,
 						delay: 0.6,
 					},
