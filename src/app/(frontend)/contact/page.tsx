@@ -22,16 +22,23 @@ export default async function Page() {
 				description={t("Head.description")}
 				credits={[{ name: "nekomimi", link: "https://twitter.com/neko__draws" }]}
 			>
-				<div className="relative size-full max-w-8xl mx-auto px-12 bg-neutral-950">
+				<div className="relative size-full max-w-8xl mx-auto">
 					<FadingImage
 						src={`/api/assets/file/letter_${locale}.webp`}
 						width={1438}
 						height={700}
 						alt=""
-						className="absolute right-4 lg:right-1/8 translate-x-1/8 bottom-0 lg:top-1/4 rotate-6 w-3/5 max-w-3xl h-auto"
+						className="absolute right-1/3 -bottom-30 -rotate-6 w-1/2 max-w-2xl h-auto contrast-105 dark:contrast-50"
 						hideSpinner
 					/>
-					<div className="absolute inset-0 bg-linear-to-r from-neutral-950" />
+					<FadingImage
+						src={`/api/assets/file/letter_${locale}.webp`}
+						width={1438}
+						height={700}
+						alt=""
+						className="absolute left-1/2 -translate-x-1/2 -bottom-10 rotate-6 w-1/2 max-w-3xl h-auto"
+						hideSpinner
+					/>
 					<FadingImage
 						src={`/api/assets/file/postmina_${locale}.webp`}
 						width={1158}
@@ -39,7 +46,7 @@ export default async function Page() {
 						alt=""
 						hideSpinner
 						loading="eager"
-						className="absolute right-1/8 bottom-0 sm:bottom-auto h-full pt-6 w-auto md:w-1/3 max-w-md md:h-auto drop-shadow-2xl drop-shadow-neutral-950/75"
+						className="absolute left-1/2 translate-x-[-45%] pt-4 w-full max-w-96 h-auto drop-shadow-2xl drop-shadow-neutral-950/25 dark:drop-shadow-neutral-950/50"
 					/>
 				</div>
 			</Title>

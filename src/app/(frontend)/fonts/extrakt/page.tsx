@@ -20,24 +20,28 @@ export async function generateMetadata() {
 }
 
 export const viewport: Viewport = {
-	themeColor: "#ADFF61",
+	themeColor: "#adff61",
 };
 
 export default function Page() {
 	const t = useTranslations();
 	return (
 		<>
-			<Title title={t("EXTRAKT.Head.title")} description={t("EXTRAKT.Head.description")} titleFont={MNExtrakt} blackText noAccents>
-				<div className="absolute inset-0 bg-[#ADFF61]">
+			<Title
+				titleFont={MNExtrakt}
+				accentColor="#adff61"
+			>
+				<div className="absolute inset-0 bg-[#adff61]">
 					<FadingImage
 						src="/api/assets/file/MNExtrakt_BG.png"
-						width={1920}
-						height={1080}
+						fill
 						alt=""
-						className="h-full w-1/2 lg:w-2/3 ml-auto object-cover"
+						className="w-full object-cover"
+						style={{imageRendering: "crisp-edges"}}
+						unoptimized
 					/>
-					<div className="absolute top-2.5 right-3 md:right-4.5 size-10.75 rounded-full bg-[#ADFF61]"/>
 				</div>
+				<div className="absolute top-2.5 right-3 md:right-4.5 size-10.75 rounded-full bg-[#0a0a0a]" />
 			</Title>
 			<main>
 				<section className="border-b border-black/5 dark:border-white/5 bg-[#0a0a0a]">
@@ -70,7 +74,11 @@ export default function Page() {
 					</div>
 					<p className="text-center text-sm mb-3 dark text-white/75">
 						{t.rich("EXTRAKT.Content.credit", {
-							Link: (chunks) => <Link href="https://funz.blue" target="_blank" rel="noopener noreferrer" className="text-link-external">{chunks}</Link>
+							Link: (chunks) => (
+								<Link href="https://funz.blue" target="_blank" rel="noopener noreferrer" className="text-link-external">
+									{chunks}
+								</Link>
+							),
 						})}
 					</p>
 				</section>
@@ -106,7 +114,7 @@ export default function Page() {
 							font={MNExtrakt}
 							pangram={{
 								de: `Weder MARATHON noch AWARIA;\nIhr Einfluss lässt sich jedoch nicht abstreiten.`,
-								en: `Neither MARATHON nor AWARIA;\nTheir influence, however, cannot be denied.`
+								en: `Neither MARATHON nor AWARIA;\nTheir influence, however, cannot be denied.`,
 							}}
 						/>
 					</div>
@@ -122,7 +130,7 @@ export default function Page() {
 							<br />
 						</div>
 						<div className="flex justify-center border-y border-black/5 dark:border-white/5 divide-x divide-black/5 dark:divide-white/5">
-						<Link href="/api/download/file/MNE0.008.zip" download target="_blank">
+							<Link href="/api/download/file/MNE0.008.zip" download target="_blank">
 								<Button design="transparent" color="green" tabIndex={-1} size="large">
 									<Download />
 									{t("COMMON.download")}

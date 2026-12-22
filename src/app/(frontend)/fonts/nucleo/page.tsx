@@ -18,7 +18,7 @@ export default function Page() {
 	const t = useTranslations();
 	return (
 		<>
-			<Title title={t("NUCLEO.Head.title")} description={t("NUCLEO.Head.description")} noAccents>
+			<Title title={t("NUCLEO.Head.title")} description={t("NUCLEO.Head.description")} monochromeLogo foregroundColor="white">
 				<div className="absolute inset-0 bg-neutral-950">
 					<FadingImage
 						src="/api/assets/file/Nucleo_Hero.webp"

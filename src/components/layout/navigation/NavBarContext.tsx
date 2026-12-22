@@ -4,18 +4,18 @@ import React, { createContext, useContext, useState, ReactNode } from "react";
 interface NavbarContextType {
 	defaultColor: "white" | "black" | undefined;
 	setDefaultColor: (value?: "white" | "black") => void;
-	noAccents: boolean;
-	setNoAccents: (value: boolean) => void;
+	monochromeLogo: boolean;
+	setMonochromeLogo: (value: boolean) => void;
 }
 
 const NavbarContext = createContext<NavbarContextType | undefined>(undefined);
 
 export const NavbarProvider = ({ children }: { children: ReactNode }) => {
 	const [defaultColor, setDefaultColor] = useState<"white" | "black" | undefined>();
-	const [noAccents, setNoAccents] = useState(false);
+	const [monochromeLogo, setMonochromeLogo] = useState(false);
 
 	return (
-		<NavbarContext.Provider value={{ defaultColor, setDefaultColor, noAccents, setNoAccents }}>
+		<NavbarContext.Provider value={{ defaultColor, setDefaultColor, monochromeLogo, setMonochromeLogo }}>
 			{children}
 		</NavbarContext.Provider>
 	);

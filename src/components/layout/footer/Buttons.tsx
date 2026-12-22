@@ -11,9 +11,8 @@ import Clipboard from "@/icons/Clipboard";
 import Error from "@/icons/Error";
 
 const code = `<a href="https://pprmint.de">
-    <img src="https://pprmint.de/88x31.png" alt="Go to pprmint.de" />
-</a>
-`;
+  <img src="https://pprmint.de/88x31.png" alt="Go to pprmint.de" />
+</a>`;
 
 export default function Buttons({ buttons }: { buttons: PaginatedDocs<ButtonType> }) {
 	const t = useTranslations();

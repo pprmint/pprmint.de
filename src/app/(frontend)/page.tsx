@@ -31,10 +31,10 @@ export default async function Page() {
 
 	return (
 		<>
-			<header className="relative h-[60vh]">
+			<header className="relative min-h-80 w-screen max-w-8xl mx-auto aspect-3/1 overflow-hidden">
 				<video
 					src="/api/assets/file/waves.webm"
-					className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-8xl h-auto"
+					className="absolute left-1/2 -translate-x-1/2 h-full xl:w-full max-w-8xl xl:h-auto"
 					autoPlay
 					muted
 					playsInline
@@ -44,14 +44,16 @@ export default async function Page() {
 					initial={{ x: "0%" }}
 					animate={{ x: "-100%" }}
 					transition={{
-						delay: 0.3,
-						duration: 2,
-						ease: "easeInOut",
+						delay: 0.9,
+						duration: 2.5,
+						type: "spring",
+						bounce: 0,
 					}}
 					className="absolute w-[150%] left-0 inset-y-0 bg-linear-to-r from-white dark:from-neutral-950 via-white dark:via-neutral-950 via-75%"
 				/>
-				<div className="absolute bottom-0 left-1/2 -translate-x-1/2">
-					<Logo className="mx-auto w-48 lg:w-64 xl:w-96 2xl:w-120 aspect-3/1 text-neutral-950 dark:text-white" />
+				<m.div className="absolute w-full top-1/2 left-1/2 -translate-1/2">
+					<div className="absolute inset-y-0 -inset-x-1/6 rounded-[100%] bg-white dark:bg-neutral-950 blur-3xl" />
+					<Logo className="relative mx-auto w-64 xl:w-100 2xl:w-120 aspect-3/1 text-neutral-950 dark:text-white" />
 					<h1 className="sr-only">pprmint.</h1>
 					<m.p
 						initial={{ letterSpacing: "-0.1em", filter: "blur(0.1em)", opacity: 0 }}
@@ -66,21 +68,13 @@ export default async function Page() {
 								bounce: 0,
 							},
 						}}
-						className="font-sans text-lg lg:text-xl xl:text-2xl text-center text-neutral-600 dark:text-neutral-300"
+						className="font-sans leading-tight text-lg lg:text-xl xl:text-2xl text-center text-balance text-neutral-600 dark:text-neutral-300"
 					>
 						{t("Content.Hero.description")}
 					</m.p>
-				</div>
+				</m.div>
 			</header>
-			<m.main
-				initial={{ opacity: 0 }}
-				animate={{
-					opacity: 1,
-					transition: {
-						delay: 1,
-						duration: 1,
-					},
-				}}
+			<main
 				className="w-full max-w-7xl px-6 xl:px-9 mx-auto text-center"
 			>
 				<section className="my-20">
@@ -95,7 +89,7 @@ export default async function Page() {
 					<h2>Stuff here.</h2>
 					<p>Lorem ipsum, whatever they say.</p>
 				</section>
-			</m.main>
+			</main>
 		</>
 	);
 }

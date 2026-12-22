@@ -15,7 +15,6 @@ export default function MinaTitle() {
 	const x1 = useSpring(0, spring);
 	const y1 = useSpring(0, spring);
 	const x2 = useSpring(0, spring);
-	const y2 = useSpring(0, spring);
 	const x3 = useSpring(0, spring);
 	const y3 = useSpring(0, spring);
 	const x4 = useSpring(0, spring);
@@ -42,7 +41,6 @@ export default function MinaTitle() {
 			x1.set(0);
 			y1.set(0);
 			x2.set(0);
-			y2.set(0);
 			x3.set(0);
 			y3.set(0);
 			x4.set(0);
@@ -56,24 +54,24 @@ export default function MinaTitle() {
 			element.removeEventListener("pointermove", handlePointerMove);
 			element.removeEventListener("pointerleave", handlePointerLeave);
 		};
-	}, [x1, y2, x2, y2, x3, y3, x4, y4]);
+	}, [x1, y1, x2, x3, y3, x4, y4]);
 
 	return (
 		<Title
-			ref={ref}
 			title={t("Head.title")}
 			description={t("Head.description")}
 			credits={[
 				{ name: "mi", link: "https://www.instagram.com/mil_porcento_" },
 				{ name: "nekomimi", link: "https://x.com/neko__draws" },
 			]}
-			blackText
+			accentColor="var(--color-green-300)"
+			foregroundColor="black"
 		>
 			<div className="size-full bg-white" ref={ref}>
-				<div className="relative size-full max-w-8xl sm:px-6 md:px-9 lg:px-12 xl:px-20 mx-auto flex items-end justify-end 2xl:justify-center">
+				<div className="relative size-full max-w-8xl sm:px-6 md:px-9 lg:px-12 xl:px-20 mx-auto flex items-end justify-center">
 					<m.div
 						style={{ x: x1, y: y1 }}
-						className="absolute -bottom-1/6 right-0 w-1/2 sm:right-1/8 sm:bottom-1/2 sm:translate-y-1/2 2xl:right-1/2 2xl:translate-x-1/2 2xl:w-2/3"
+						className="absolute top-1/2 left-1/2 -translate-1/2 w-2/3"
 					>
 						<FadingImage
 							hideSpinner
@@ -96,7 +94,7 @@ export default function MinaTitle() {
 					</m.div>
 					<m.div
 						style={{ x: x2 }}
-						className="relative flex justify-center items-end translate-x-1/2 sm:translate-0 w-auto h-full xl:w-3/4 xl:h-full"
+						className="relative flex justify-center items-end w-3/4 h-full"
 					>
 						<FadingImage
 							hideSpinner
