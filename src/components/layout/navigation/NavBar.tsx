@@ -202,7 +202,7 @@ export default function NavBar() {
 				className="absolute z-90 top-2.5 right-3 md:right-[18px] p-3 rounded-full hover:bg-black/10 dark:hover:bg-white/10"
 				onClick={toggleOpen}
 			>
-				<MenuIcon close={navOpen} size={19} xPadding={1} yPadding={3} strokeWidth={2} />
+				<MenuIcon close={navOpen} size={18} xPadding={1} yPadding={3} strokeWidth={2} />
 			</button>
 			<AnimatePresence>
 				{navOpen && (
