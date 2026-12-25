@@ -2,7 +2,7 @@
 import { ReactNode, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
-import * as Dialog from "@radix-ui/react-dialog";
+import * as Dialog from "radix-ui/dialog";
 import FadingImage from "@/components/ui/FadingImage";
 import * as m from "motion/react-m";
 

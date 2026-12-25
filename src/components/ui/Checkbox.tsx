@@ -1,5 +1,5 @@
 "use client";
-import * as RCheckbox from "@radix-ui/react-checkbox";
+import * as RCheckbox from "radix-ui/checkbox";
 
 interface CheckboxProps extends RCheckbox.CheckboxProps {
 	color?: "neutral" | "red" | "yellow" | "green" | "blue" | "violet";

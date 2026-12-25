@@ -2,7 +2,7 @@ import Check from "@/icons/Check";
 import ChevronDown from "@/icons/ChevronDown";
 import ChevronUp from "@/icons/ChevronUp";
 import X from "@/icons/X";
-import * as RadixSelect from "@radix-ui/react-select";
+import * as RadixSelect from "radix-ui/select";
 
 interface SelectProps {
 	label: string;

@@ -5,8 +5,8 @@ import Image from "next/image";
 import FadingImage from "@/components/ui/FadingImage";
 import { TransformWrapper, TransformComponent } from "react-zoom-pan-pinch";
 import type { Mina } from "@/payload-types";
-import * as Dialog from "@radix-ui/react-dialog";
-import * as ContextMenu from "@radix-ui/react-context-menu";
+import * as Dialog from "radix-ui/dialog";
+import * as ContextMenu from "radix-ui/context-menu";
 
 import * as m from "motion/react-client";
 import { AnimatePresence, eachAxis, Variants } from "motion/react";

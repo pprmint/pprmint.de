@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import * as m from "motion/react-m";
 import { useTranslations } from "next-intl";
-import * as Dialog from "@radix-ui/react-dialog";
+import * as Dialog from "radix-ui/dialog";
 
 import Error from "@/icons/Error";
 import { PaginatedDocs } from "payload";

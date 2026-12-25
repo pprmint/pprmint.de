@@ -3,7 +3,7 @@ import { Button as ButtonType } from "@/payload-types";
 import Image from "next/image";
 import Link from "next/link";
 import { PaginatedDocs } from "payload";
-import * as Dialog from "@radix-ui/react-dialog";
+import * as Dialog from "radix-ui/dialog";
 import Button from "@/components/ui/Button";
 import { useTranslations } from "next-intl";
 import { toast } from "sonner";

@@ -1,4 +1,4 @@
-import * as Dialog from "@radix-ui/react-dialog";
+import * as Dialog from "radix-ui/dialog";
 import config from "@payload-config";
 import { getPayload } from "payload";
 import AnimatedCounter from "./counter";

@@ -16,7 +16,7 @@ import { MNVaria } from "@/fonts/MNVaria/MNVaria";
 import "@/styles.css";
 
 import { NavbarProvider } from "@/components/layout/navigation/NavBarContext";
-import { TooltipProvider } from "@radix-ui/react-tooltip";
+import { TooltipProvider } from "radix-ui/tooltip";
 import TransitionProvider from "./transitionProvider";
 
 export const metadata: Metadata = {

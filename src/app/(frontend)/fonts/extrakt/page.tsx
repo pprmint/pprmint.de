@@ -30,6 +30,7 @@ export default function Page() {
 			<Title
 				titleFont={MNExtrakt}
 				accentColor="#adff61"
+				foregroundColor="white"
 			>
 				<div className="absolute inset-0 bg-[#adff61]">
 					<FadingImage

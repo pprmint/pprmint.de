@@ -1,4 +1,4 @@
-import * as RadixTooltip from "@radix-ui/react-tooltip";
+import * as RadixTooltip from "radix-ui/tooltip";
 import { PropsWithChildren, ReactNode } from "react";
 
 interface TooltipProps {

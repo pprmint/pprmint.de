@@ -5,9 +5,9 @@ import saveAs from "file-saver";
 import * as m from "motion/react-m";
 import { AnimatePresence } from "motion/react";
 
-import * as Slider from "@radix-ui/react-slider";
-import * as ContextMenu from "@radix-ui/react-context-menu";
-import * as Progress from "@radix-ui/react-progress";
+import * as Slider from "radix-ui/slider";
+import * as ContextMenu from "radix-ui/context-menu";
+import * as Progress from "radix-ui/progress";
 import { useTranslations } from "next-intl";
 import Play from "@/icons/Play";
 import SkipPrevious from "@/icons/SkipPrevious";

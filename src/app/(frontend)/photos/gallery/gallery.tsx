@@ -6,7 +6,7 @@ import FadingImage from "@/components/ui/FadingImage";
 import { TransformWrapper, TransformComponent } from "react-zoom-pan-pinch";
 import { Photo } from "@/payload-types";
 import { PaginatedDocs } from "payload";
-import * as Dialog from "@radix-ui/react-dialog";
+import * as Dialog from "radix-ui/dialog";
 import Tooltip from "@/components/ui/Tooltip";
 import CameraAperture from "@/icons/CameraAperture";
 import CameraIso from "@/icons/CameraIso";

@@ -4,7 +4,7 @@ import { Mina } from "@/payload-types";
 
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useTranslations } from "next-intl";
-import * as ContextMenu from "@radix-ui/react-context-menu";
+import * as ContextMenu from "radix-ui/context-menu";
 import saveAs from "file-saver";
 
 import ExternalLink from "@/icons/ExternalLink";

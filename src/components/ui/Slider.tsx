@@ -1,4 +1,4 @@
-import * as RadixSlider from "@radix-ui/react-slider";
+import * as RadixSlider from "radix-ui/slider";
 
 interface SliderProps {
 	label: string;

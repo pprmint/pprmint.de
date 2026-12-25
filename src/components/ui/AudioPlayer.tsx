@@ -2,7 +2,7 @@
 import dynamic from "next/dynamic";
 import { useRef, useState, useEffect, PropsWithChildren } from "react";
 
-import * as Slider from "@radix-ui/react-slider";
+import * as Slider from "radix-ui/slider";
 import { useTranslations } from "next-intl";
 import Play from "@/icons/Play";
 import Pause from "@/icons/Pause";
