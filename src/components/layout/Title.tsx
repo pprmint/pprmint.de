@@ -33,20 +33,20 @@ export default function Title(
 		<header ref={props.ref} className="relative w-full text-balance">
 			{props.children && (
 				<>
-					<div className="relative w-full aspect-3/1 max-h-132 overflow-hidden">{props.children}</div>
+					<div className="relative w-full aspect-3/2 sm:aspect-3/1 max-h-132 overflow-hidden">{props.children}</div>
 					<div className="w-full h-1" style={{ backgroundColor: props.accentColor || "var(--color-green)" }} />
 				</>
 			)}
-			{props.title && props.description && (
+			{props.title && (
 				<div
-					className={`w-full max-w-8xl sm:px-6 md:px-9 lg:px-12 xl:px-20 mx-auto ${props.children ? "mt-12" : "mt-28"} mb-12 flex justify-between`}
+					className={`w-full max-w-8xl px-6 md:px-9 lg:px-12 xl:px-20 mx-auto ${props.children ? "mt-6 sm:mt-12" : "mt-28"} mb-12 sm:flex justify-between`}
 				>
 					<h1 className={`relative pb-0 ${props.titleFont ? props.titleFont.className : MNVaria.className}`}>
 						{props.title}
 						<span style={{ color: props.accentColor || "var(--color-green)" }}>.</span>
 					</h1>
-					<div className="text-right max-w-2/3">
-						<p className="text-xl md:text-2xl xl:text-3xl text-balance text-neutral-950 dark:text-white leading-tight">
+					<div className="sm:text-right sm:max-w-3/5">
+						<p className="w-full text-xl md:text-2xl xl:text-3xl text-balance text-neutral-950 dark:text-white leading-tight">
 							{props.description}
 						</p>
 						{props.children && props.credits && (

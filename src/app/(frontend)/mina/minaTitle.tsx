@@ -94,7 +94,7 @@ export default function MinaTitle() {
 					</m.div>
 					<m.div
 						style={{ x: x2 }}
-						className="relative flex justify-center items-end w-3/4 h-full"
+						className="relative flex justify-center items-end h-8/10 md:w-3/4 md:h-full"
 					>
 						<FadingImage
 							hideSpinner

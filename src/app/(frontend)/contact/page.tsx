@@ -28,7 +28,7 @@ export default async function Page() {
 						width={1438}
 						height={700}
 						alt=""
-						className="absolute right-1/3 -bottom-30 -rotate-6 w-1/2 max-w-2xl h-auto contrast-105 dark:contrast-50"
+						className="absolute right-1/2 -translate-x-1/6 sm:translate-x-1/4 -bottom-1/6 sm:-bottom-1/3 -rotate-6 w-1/2 max-w-2xl h-auto contrast-105 dark:contrast-50"
 						hideSpinner
 					/>
 					<FadingImage
@@ -36,7 +36,7 @@ export default async function Page() {
 						width={1438}
 						height={700}
 						alt=""
-						className="absolute left-1/2 -translate-x-1/2 -bottom-10 rotate-6 w-1/2 max-w-3xl h-auto"
+						className="absolute left-1/2 -translate-x-1/2 -bottom-1/10 rotate-6 w-2/3 sm:w-1/2 min-w-48 max-w-3xl h-auto"
 						hideSpinner
 					/>
 					<FadingImage
@@ -46,7 +46,7 @@ export default async function Page() {
 						alt=""
 						hideSpinner
 						loading="eager"
-						className="absolute left-1/2 translate-x-[-45%] pt-4 w-full max-w-96 h-auto drop-shadow-2xl drop-shadow-neutral-950/25 dark:drop-shadow-neutral-950/50"
+						className="absolute left-1/2 translate-x-[-45%] pt-12 sm:pt-4 w-1/2 sm:w-1/3 max-w-96 h-auto drop-shadow-2xl drop-shadow-neutral-950/25 dark:drop-shadow-neutral-950/50"
 					/>
 				</div>
 			</Title>

@@ -10,6 +10,7 @@ import FontSection from "./FontSection";
 import { MNCovert } from "@/fonts/MNCovert/MNCovert";
 import { MNMarkow } from "@/fonts/MNMarkow/MNMarkow";
 import { MNExtrakt } from "@/fonts/MNExtrakt/MNExtrakt";
+import FadingImage from "@/components/ui/FadingImage";
 
 export async function generateMetadata() {
 	const t = await getTranslations("FONTS");
@@ -23,7 +24,17 @@ export default async function Page() {
 	const t = await getTranslations("FONTS");
 	return (
 		<>
-			<Title title={t("Head.title")} description={t("Head.description")} />
+			<Title title={t("Head.title")} description={t("Head.description")} foregroundColor="white">
+				<div className="absolute inset-0 bg-neutral-950">
+					<FadingImage
+						src="/api/assets/file/MinaSans_title.webp"
+						fill
+						alt=""
+						hideSpinner
+						className="object-cover object-top"
+					/>
+				</div>
+			</Title>
 			<main className="max-w-8xl mx-auto sm:px-6 md:px-9 lg:px-12 xl:px-20 grid-cols-2 xl:grid">
 				<FontSection
 					name="MN Extrakt"
@@ -34,7 +45,7 @@ export default async function Page() {
 						{
 							tag: "YOPQ",
 							steps: [-50, 0],
-							initial: 0
+							initial: 0,
 						},
 					]}
 				>

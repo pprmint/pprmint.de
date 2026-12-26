@@ -28,7 +28,7 @@ export default function FadingImage({ className, hideSpinner, focalX, focalY, ..
 				className={`${loaded ? "opacity-100" : "opacity-0"}${className ? ` ${className}` : ""}`}
 				style={{
 					transition: "opacity 0.4s",
-					objectPosition: focalX && focalY ? `${focalX}% ${focalY}%` : "50% 50%",
+					objectPosition: focalX && focalY ? `${focalX}% ${focalY}%` : undefined,
 				}}
 				draggable={false}
 				{...rest}
