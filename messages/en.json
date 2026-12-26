@@ -219,7 +219,7 @@
 			}
 		},
 		"Head": {
-			"description": "Ask a question, get a response.",
+			"description": "Questions, answers and lots of text fields.",
 			"title": "Contact"
 		}
 	},
@@ -708,7 +708,7 @@
 					"title": "Articles"
 				},
 				"Contact": {
-					"description": "Get answers to (almost) all of your questions.",
+					"description": "Where your questions may be answered.",
 					"title": "Contact"
 				},
 				"Home": {
@@ -716,27 +716,23 @@
 					"title": "Home page"
 				},
 				"Mina": {
-					"description": "The greenest page on this entire website.",
+					"description": "Green has never been cuter.",
 					"title": "Mina"
 				},
 				"title": "General"
 			},
 			"Other": {
-				"AI": {
-					"description": "My stance on usage of my work for training AI.",
-					"title": "AI training declaration"
-				},
-				"Potato": {
-					"description": "Visit a less intense version of this website.",
-					"title": "Potato"
-				},
 				"Privacy": {
-					"description": "Spoiler: I don't store anything special.",
+					"description": "Find out what data is processed upon your visit.",
 					"title": "Privacy policy"
+				},
+				"Terms": {
+					"description": "Find out if and how you may use my creations.",
+					"title": "Usage terms"
 				},
 				"title": "Other"
 			},
-			"Work": {
+			"Works": {
 				"Fonts": {
 					"description": "For your finest scriptures.",
 					"title": "Fonts"
@@ -749,18 +745,17 @@
 					"description": "A few snapshots.",
 					"title": "Photos"
 				},
-				"Projects": {
-					"AppIcons": {
-						"description": "Windows-11-style app icons.",
-						"title": "App icons"
-					},
-					"Icons": {
-						"description": "15x15 icons for UIs.",
-						"title": "Icons"
-					},
-					"More": {
-						"title": "View more projects..."
-					}
+				"Websites": {
+					"description": "Same as this site, but for others.",
+					"title": "Websites"
+				},
+				"AppIcons": {
+					"description": "Windows-11-style app icons.",
+					"title": "App icons"
+				},
+				"Icons": {
+					"description": "15x15 icons for UIs.",
+					"title": "Icons"
 				},
 				"title": "Work"
 			}

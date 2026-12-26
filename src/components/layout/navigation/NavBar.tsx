@@ -1,22 +1,19 @@
 "use client";
-import { useEffect, useRef, useState } from "react";
-import { usePathname } from "next/navigation";
+import { useEffect, useState } from "react";
 import Link from "next/link";
-import { useTranslations } from "next-intl";
-import { Pages, Projects } from "./Links";
 import { useNavbar } from "./NavBarContext";
-import * as m from "motion/react-m";
-import { AnimatePresence } from "motion/react";
+import DesktopNav from "./Desktop";
+import { Links } from "./Links";
+import NoSSR from "@/components/NoSSR";
+import MediaQuery from "react-responsive";
+import MobileNav from "./Mobile";
 
 export default function NavBar() {
-	const t = useTranslations("NAVIGATION");
-	const pathname = usePathname();
 	const { defaultColor, monochromeLogo } = useNavbar();
 	const [solid, setSolid] = useState(false);
 	// Show "solid" background when scrolling.
 	useEffect(() => {
 		const handleScroll = () => {
-			setNavOpen(false);
 			if (window.scrollY > 0) {
 				setSolid(true);
 			} else {
@@ -29,77 +26,9 @@ export default function NavBar() {
 		};
 	}, []);
 
-	// Opening and closing logic
-	const [navOpen, setNavOpen] = useState(false);
-	const handleOpen = () => {
-		setNavOpen(true);
-		setSolid(true);
-	};
-	const handleClose = () => {
-		setNavOpen(false);
-		if (window.scrollY > 0) {
-			setSolid(true);
-		} else {
-			setSolid(false);
-		}
-	};
-	const toggleOpen = navOpen ? handleClose : handleOpen;
-	useEffect(() => {
-		const handleKeyDown = (event: KeyboardEvent) => {
-			if (event.key === "Escape") {
-				handleClose();
-			}
-		};
-		document.addEventListener("keydown", handleKeyDown);
-		return () => {
-			document.removeEventListener("keydown", handleKeyDown);
-		};
-	}, []);
-
-	// Handle click outside of nav.
-	const navRef = useRef<HTMLDivElement>(null);
-	useEffect(() => {
-		const handleClickOutside = (e: MouseEvent) => {
-			if (navRef.current && !navRef.current.contains(e.target as Node)) {
-				handleClose();
-			}
-		};
-		if (navOpen) {
-			document.addEventListener("mousedown", handleClickOutside);
-		}
-		return () => {
-			document.removeEventListener("mousedown", handleClickOutside);
-		};
-	}, [navOpen]);
-
-	function NavLink({ string, href, noDescription }: { string: string; href: string; noDescription?: boolean }) {
-		return (
-			<Link
-				className={`flex items-center ${
-					pathname === href
-						? "text-neutral-950 dark:text-white bg-neutral-50 dark:bg-neutral-900 cursor-default"
-						: "hover:bg-neutral-50 dark:hover:bg-neutral-900 active:bg-black/10 dark:active:bg-white/10 duration-75"
-				} px-3 py-2 w-full duration-75 hover:duration-0 rounded-md`}
-				key={href}
-				href={href}
-				onClick={handleClose}
-			>
-				<li>
-					<div className="flex flex-col">
-						<span className="leading-4.5">{t(`Path.${string}.title`)}</span>
-						{!noDescription && <span className="text-xs opacity-75">{t(`Path.${string}.description`)}</span>}
-					</div>
-				</li>
-			</Link>
-		);
-	}
-
 	return (
 		<nav
-			ref={navRef}
-			className={`z-90 fixed top-0 inset-x-0 ${
-				navOpen ? "h-full md:h-96 xl:h-84 2xl:h-72 shadow-xl shadow-neutral-950/5 dark:shadow-neutral-950/25" : "h-16"
-			} flex justify-between duration-250 ease-out-quint overflow-auto border-b ${
+			className={`z-90 fixed flex items-center top-0 w-screen pl-7 pr-4 h-16 justify-between duration-250 transition-colors border-b ${
 				!solid
 					? defaultColor === "white"
 						? "text-white"
@@ -108,9 +37,9 @@ export default function NavBar() {
 							: "text-neutral-950 dark:text-white"
 					: "text-neutral-950 dark:text-white"
 			}
-				${solid || navOpen ? "bg-white dark:bg-neutral-950 border-neutral-50 dark:border-neutral-900" : "border-transparent"}`}
+				${solid ? "bg-white dark:bg-neutral-950 border-neutral-50 dark:border-neutral-900" : "border-transparent"}`}
 		>
-			<Link className="absolute z-90 left-6 md:left-[33px] top-3.5" href="/" onClick={handleClose}>
+			<Link className="mt-0.5" href="/">
 				<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 157 35" className="h-auto w-[157px] mt-[3px]">
 					<path
 						fill="currentColor"
@@ -198,132 +127,14 @@ export default function NavBar() {
 					</defs>
 				</svg>
 			</Link>
-			<button
-				className="absolute z-90 top-2.5 right-3 md:right-[18px] p-3 rounded-full hover:bg-black/10 dark:hover:bg-white/10"
-				onClick={toggleOpen}
-			>
-				<MenuIcon close={navOpen} size={18} xPadding={1} yPadding={3} strokeWidth={2} />
-			</button>
-			<AnimatePresence>
-				{navOpen && (
-					<m.div
-						initial={{ opacity: 0, y: -10 }}
-						animate={{
-							opacity: 1,
-							y: 0,
-							transition: {
-								delay: 0.05,
-								duration: 0.3,
-								type: "spring",
-								bounce: 0,
-							},
-						}}
-						exit={{
-							opacity: 0,
-							y: -10,
-							transition: { duration: 0.1, ease: "linear" },
-						}}
-						className="md:grid md:grid-cols-4 md:gap-3 xl:gap-9 px-3 xl:px-6 pb-9 w-full 2xl:max-w-7xl md:mx-3 xl:mx-52 3xl:mx-auto overflow-auto md:overflow-hidden z-80"
-					>
-						<div className="w-full h-max pt-20 xl:pt-4.5">
-							<div className="flex items-baseline gap-3">
-								<p className="pl-3 text-neutral-950 dark:text-white text-lg font-varia font-semibold">
-									{t("Path.General.title")}
-								</p>
-								<div className="w-full h-px bg-neutral-950/5 dark:bg-neutral-900" />
-							</div>
-							<ul className="grid grid-cols-1 gap-0.5">
-								{Pages.map((Page, index) => (
-									<NavLink key={index} string={`General.${Page.strings}`} href={Page.link} />
-								))}
-							</ul>
-						</div>
-						<div className="w-full h-max col-span-2 pt-8 md:pt-20 xl:pt-4.5">
-							<div className="flex items-baseline gap-3">
-								<p className="pl-3 text-neutral-950 dark:text-white text-lg font-varia font-semibold">
-									{t("Path.Work.title")}
-								</p>
-								<div className="w-full h-px bg-neutral-50 dark:bg-neutral-900" />
-							</div>
-							<ul className="grid grid-cols-1 md:grid-cols-2 gap-0.5">
-								<NavLink string="Work.Graphics" href="/graphics" />
-								<NavLink string="Work.Photos" href="/photos" />
-								<NavLink string="Work.Fonts" href="/fonts" />
-								{Projects.map((Project, index) => (
-									<NavLink key={index} string={`Work.Projects.${Project.strings}`} href={Project.link} />
-								))}
-								<NavLink string="Work.Projects.More" href="/projects" noDescription />
-							</ul>
-						</div>
-						<div className="w-full h-max pt-8 md:pt-20 xl:pt-4.5">
-							<div className="flex items-baseline gap-3">
-								<p className="pl-3 text-neutral-950 dark:text-white text-lg font-varia font-semibold">
-									{t("Path.Other.title")}
-								</p>
-								<div className="w-full h-px bg-neutral-950/5 dark:bg-neutral-900" />
-							</div>
-							<ul className="grid grid-cols-1 gap-0.5">
-								<NavLink string="Other.Privacy" href="/privacy" />
-								<NavLink string="Other.AI" href="/ai" />
-							</ul>
-						</div>
-					</m.div>
-				)}
-			</AnimatePresence>
+			<NoSSR>
+				<MediaQuery maxWidth={639}>
+					<MobileNav items={Links} />
+				</MediaQuery>
+				<MediaQuery minWidth={640}>
+					<DesktopNav items={Links} />
+				</MediaQuery>
+			</NoSSR>
 		</nav>
-	);
-}
-
-function MenuIcon({
-	close,
-	size,
-	xPadding,
-	yPadding,
-	strokeWidth,
-}: {
-	close: boolean;
-	size: number;
-	xPadding: number;
-	yPadding: number;
-	strokeWidth: number;
-}) {
-	return (
-		<svg
-			width={size}
-			height={size}
-			xmlns="http://www.w3.org/2000/svg"
-			strokeWidth={strokeWidth}
-			className="stroke-current fill-none"
-			strokeLinecap="butt"
-		>
-			<path
-				d={
-					close
-						? `M${yPadding},${yPadding} ${size / 2},${size / 2} ${size - yPadding},${yPadding}`
-						: `M${xPadding},${yPadding + (size % 2 ? 0.5 : 0)} ${size / 2},${
-								yPadding + (size % 2 ? 0.5 : 0)
-							} ${size - xPadding},${yPadding + (size % 2 ? 0.5 : 0)}`
-				}
-				className="duration-400 ease-out-quint"
-			/>
-			<path
-				d={
-					close
-						? `M${size / 2},${size / 2} ${size / 2},${size / 2}`
-						: `M${xPadding},${size / 2} ${size - xPadding},${size / 2}`
-				}
-				className="duration-400 ease-out-quint"
-			/>
-			<path
-				d={
-					close
-						? `M${yPadding},${size - yPadding} ${size / 2},${size / 2} ${size - yPadding},${size - yPadding}`
-						: `M${xPadding},${size - yPadding - (size % 2 ? 0.5 : 0)} ${size / 2},${
-								size - yPadding - (size % 2 ? 0.5 : 0)
-							} ${size - xPadding},${size - yPadding - (size % 2 ? 0.5 : 0)}`
-				}
-				className="duration-400 ease-out-quint"
-			/>
-		</svg>
 	);
 }

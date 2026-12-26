@@ -219,7 +219,7 @@
 			}
 		},
 		"Head": {
-			"description": "Stelle eine Frage, erhalte (irgendwann) eine Antwort.",
+			"description": "Fragen, Antworten und viele Textfelder.",
 			"title": "Kontakt"
 		}
 	},
@@ -704,11 +704,11 @@
 		"Path": {
 			"General": {
 				"Articles": {
-					"description": "Worte über meine Projekte oder was anderes.",
+					"description": "Viele Worte über meine Projekte sowie sonstiges Gequassel.",
 					"title": "Artikel"
 				},
 				"Contact": {
-					"description": "Erhalte Antworten auf (fast) alle deine Fragen.",
+					"description": "Wo deine Fragen vielleicht auf Antworten treffen.",
 					"title": "Kontakt"
 				},
 				"Home": {
@@ -716,27 +716,23 @@
 					"title": "Startseite"
 				},
 				"Mina": {
-					"description": "Keine Seite ist grüner als diese.",
+					"description": "Grün war noch nie so niedlich.",
 					"title": "Mina"
 				},
 				"title": "Allgemein"
 			},
 			"Other": {
-				"AI": {
-					"description": "Mein Standpankt zur Verwendung meiner Werke für KI-Training.",
-					"title": "Erklärung bzgl. KI-Training"
-				},
-				"Potato": {
-					"description": "Besuche eine weniger aufwendige Version dieser Website.",
-					"title": "Kartoffel"
-				},
 				"Privacy": {
-					"description": "Spoiler: Ich speichere nix besonderes.",
+					"description": "Erfahre, welche Daten bei deinem Besuch verarbeitet werden.",
 					"title": "Datenschutzerklärung"
+				},
+				"Terms": {
+					"description": "Erfahre, ob und wie du meine Kreationen verwenden darfst.",
+					"title": "Nutzungsbedingungen"
 				},
 				"title": "Weiteres"
 			},
-			"Work": {
+			"Works": {
 				"Fonts": {
 					"description": "Für deine wertvollsten Schriftstücke.",
 					"title": "Schriftarten"
@@ -749,18 +745,17 @@
 					"description": "Einige Schnappschüsse.",
 					"title": "Fotos"
 				},
-				"Projects": {
-					"AppIcons": {
-						"description": "App-Symbole im Windows-11-Stil.",
-						"title": "App-Symbole"
-					},
-					"Icons": {
-						"description": "15x15 Icons für UIs.",
-						"title": "Icons"
-					},
-					"More": {
-						"title": "Weitere Projekte ansehen..."
-					}
+				"Websites": {
+					"description": "So etwas wie hier, aber für wen anders.",
+					"title": "Websites"
+				},
+				"AppIcons": {
+					"description": "App-Symbole im Windows-11-Stil.",
+					"title": "App-Symbole"
+				},
+				"Icons": {
+					"description": "15x15 Icons für UIs.",
+					"title": "Icons"
 				},
 				"title": "Werke"
 			}
