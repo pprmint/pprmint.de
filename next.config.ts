@@ -36,6 +36,7 @@ module.exports = withPayload(
 		experimental: {
 			useTypeScriptCli: true,
 		},
+		allowedDevOrigins: [process.env.DEV_LAN_IP],
 		images: {
 			qualities: [75, 90, 100],
 			remotePatterns: [
@@ -108,7 +109,7 @@ module.exports = withPayload(
 				},
 				{
 					source: "/mintcraft",
-					destination: "/projects/mintcraft",
+					destination: "https://modrinth.com/resourcepack/mintcraft",
 					permanent: false,
 				},
 				{
@@ -118,17 +119,17 @@ module.exports = withPayload(
 				},
 				{
 					source: "/ytdlp",
-					destination: "/projects/ytdg",
+					destination: "https://github.com/pprmint/yt-dlp-GUI",
 					permanent: false,
 				},
 				{
 					source: "/ytdlg",
-					destination: "/projects/ytdg",
+					destination: "https://github.com/pprmint/yt-dlp-GUI",
 					permanent: false,
 				},
 				{
 					source: "/yt-dlp-gui",
-					destination: "/projects/ytdg",
+					destination: "https://github.com/pprmint/yt-dlp-GUI",
 					permanent: false,
 				},
 				{
