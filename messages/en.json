@@ -701,6 +701,8 @@
 		}
 	},
 	"NAVIGATION": {
+		"title": "Navigation",
+		"description": "Navigate to other pages on the site.",
 		"Path": {
 			"General": {
 				"Articles": {
@@ -757,7 +759,7 @@
 					"description": "15x15 icons for UIs.",
 					"title": "Icons"
 				},
-				"title": "Work"
+				"title": "Works"
 			}
 		}
 	},

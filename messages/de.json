@@ -701,6 +701,8 @@
 		}
 	},
 	"NAVIGATION": {
+		"title": "Navigation",
+		"description": "Navigiere zu verschiednen Unterseiten.",
 		"Path": {
 			"General": {
 				"Articles": {

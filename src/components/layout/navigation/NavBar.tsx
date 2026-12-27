@@ -28,7 +28,7 @@ export default function NavBar() {
 
 	return (
 		<nav
-			className={`z-90 fixed flex items-center top-0 w-screen pl-7 pr-4 h-16 justify-between duration-250 transition-colors border-b ${
+			className={`z-90 fixed flex items-center top-0 w-screen pl-6 sm:pl-7 pr-3 sm:pr-4 h-16 justify-between duration-250 transition-colors border-b ${
 				!solid
 					? defaultColor === "white"
 						? "text-white"
