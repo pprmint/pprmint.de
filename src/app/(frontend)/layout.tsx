@@ -2,7 +2,7 @@ import { Metadata, Viewport } from "next";
 import { ThemeProvider } from "next-themes";
 import { NextIntlClientProvider } from "next-intl";
 import { getLocale, getMessages } from "next-intl/server";
-import { LazyMotion, domAnimation } from "motion/react";
+import { LazyMotion, domMax } from "motion/react";
 import Toast from "@/components/ui/Toast";
 
 import NavBar from "@/components/layout/navigation/NavBar";
@@ -49,7 +49,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
 			<body
 				className={`${BasierSquare.variable} ${BasierSquareNarrow.variable} ${BasierSquareMono.variable} ${MNVaria.variable} font-sans bg-white dark:bg-neutral-950 max-w-screen overflow-x-hidden selection:bg-green/50 text-neutral-950/75 dark:text-white/75 focus:outline-hidden`}
 			>
-				<LazyMotion features={domAnimation}>
+				<LazyMotion features={domMax}>
 					<ThemeProvider defaultTheme="system" themes={["light", "dark", "system"]} attribute="class">
 						<noscript>
 							<div className="px-2 py-1 bg-red text-black fixed z-100 top-0 left-1/2 -translate-x-1/2 rounded-b-md w-full max-w-max">
