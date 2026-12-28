@@ -54,8 +54,15 @@ export default async function GallerySuspense({
 	// Filters.
 	let filters: Where[] = [];
 
-	// Always filter out smut unless nsfw=show in search param.
-	if (nsfw !== "show") {
+	// Devious.
+	if (nsfw === "only") {
+		filters.push({
+			nsfw: {
+				equals: true,
+			},
+		});
+	} else if (nsfw !== "show") {
+		// Always filter out smut unless nsfw=show in search param.
 		filters.push({
 			nsfw: {
 				equals: false,
