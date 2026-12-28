@@ -715,7 +715,7 @@
 
 @layer base {
 	h1 {
-		@apply text-neutral-950 dark:text-white font-varia text-4xl md:text-5xl lg:text-6xl xl:text-8xl pb-3;
+		@apply text-neutral-950 dark:text-white font-varia text-4xl md:text-5xl lg:text-6xl xl:text-7xl pb-3;
 	}
 	h2 {
 		@apply text-neutral-950 dark:text-white font-varia text-3xl md:text-4xl lg:text-5xl pb-3;
