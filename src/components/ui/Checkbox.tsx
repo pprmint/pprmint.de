@@ -29,7 +29,8 @@ export default function Checkbox({ color = "neutral", large, ...rest }: Checkbox
 								data-[state='unchecked']:hover:bg-violet-100 dark:data-[state='unchecked']:hover:bg-violet-900\
 								text-violet-950 data-[state='checked']:bg-violet data-[state='checked']:hover:bg-violet-400"
 							: !rest.disabled
-								? "data-[state='unchecked']:hover:bg-neutral-50 dark:data-[state='unchecked']:hover:bg-neutral-900\
+								? "data-[state='unchecked']:border-neutral-100 dark:data-[state='unchecked']:border-neutral-800\
+									data-[state='unchecked']:hover:bg-neutral-100 dark:data-[state='unchecked']:hover:bg-neutral-800\
 									data-[state='checked']:bg-neutral-950 dark:data-[state='checked']:bg-white data-[state='checked']:hover:bg-neutral-900 data-[state='checked']:active:bg-neutral-950 dark:data-[state='checked']:bg-white dark:data-[state='checked']:hover:bg-neutral-100 dark:data-[state='checked']:active:bg-neutral-200 text-white dark:text-neutral-900"
 								: "bg-neutral-50 dark:bg-neutral-900 text-neutral-300 dark:text-neutral-700";
 
@@ -37,7 +38,7 @@ export default function Checkbox({ color = "neutral", large, ...rest }: Checkbox
 		<RCheckbox.Root
 			className={`group ${colors} flex items-center justify-center ${
 				large ? "size-9 rounded-md" : "size-6 rounded-sm"
-			} active:opacity-75 duration-100 hover:duration-0 ${!rest.disabled ? "border data-[state='checked']:border-transparent" : ""}`}
+			} active:opacity-75 duration-100 hover:duration-0 active:shadow-inner active:border-0 ${!rest.disabled ? "border data-[state='checked']:border-transparent" : ""}`}
 			{...rest}
 		>
 			<RCheckbox.Indicator>
