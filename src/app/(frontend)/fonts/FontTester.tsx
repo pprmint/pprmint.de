@@ -211,7 +211,6 @@ export default function FontTester(props: {
 										<div key={feature} className="mt-3 flex gap-3 text-left leading-4.5 items-center">
 											<Checkbox
 												id={feature}
-												border
 												checked={enabledFeatures.includes(feature)}
 												onCheckedChange={() => toggleFeature(feature)}
 											/>
@@ -230,7 +229,6 @@ export default function FontTester(props: {
 										<div key={stylisticSet.tag} className="mt-3 flex gap-3 text-left leading-4.5 items-center">
 											<Checkbox
 												id={stylisticSet.tag}
-												border
 												checked={enabledFeatures.includes(stylisticSet.tag)}
 												onCheckedChange={() => toggleFeature(stylisticSet.tag)}
 											/>
@@ -249,7 +247,6 @@ export default function FontTester(props: {
 										<div key={characterVariant.tag} className="mt-3 flex gap-3 text-left leading-4.5 items-center">
 											<Checkbox
 												id={characterVariant.tag}
-												border
 												checked={enabledFeatures.includes(characterVariant.tag)}
 												onCheckedChange={() => toggleFeature(characterVariant.tag)}
 											/>
