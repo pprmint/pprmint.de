@@ -8,27 +8,27 @@ import dynamic from "next/dynamic";
 import Sun from "@/icons/Sun";
 import Tooltip from "@/components/ui/Tooltip";
 import { useTranslations } from "next-intl";
+import MediaQuery from "react-responsive";
 
 function ThemeSwitch() {
 	const { theme, setTheme } = useTheme();
 	const t = useTranslations("FOOTER.Theme");
 
 	return (
-		<div className="group relative flex w-max border border-black/5 dark:border-white/5">
-			<div
-				className={`absolute inset-y-0 bg-black/5 dark:bg-white/5 ${
-					theme === "light" ? "left-2/3 right-0" : theme === "dark" ? "left-0 right-2/3" : "left-1/3 right-1/3"
-				} duration-100 ease-out`}
-			/>
+		<div className="group relative flex gap-px w-max rounded-sm overflow-clip">
 			{[
 				{ name: "dark", icon: <Moon /> },
 				{
 					name: "system",
 					icon: (
-						<Fragment>
-							<Computer className="hidden sm:block" />
-							<SmartphoneHomeButton className="sm:hidden" />
-						</Fragment>
+						<>
+							<MediaQuery maxWidth={639}>
+								<SmartphoneHomeButton />
+							</MediaQuery>
+							<MediaQuery minWidth={640}>
+								<Computer />
+							</MediaQuery>
+						</>
 					),
 				},
 				{ name: "light", icon: <Sun /> },
@@ -38,9 +38,9 @@ function ThemeSwitch() {
 						onClick={() => setTheme(item.name)}
 						className={`relative p-1.5 ${
 							theme === item.name
-								? "text-neutral-950 dark:text-white group-hover:text-inherit hover:text-neutral-950 dark:hover:text-white"
-								: "hover:text-neutral-950 dark:hover:text-white"
-						} duration-100 active:duration-75 active:opacity-75`}
+								? "text-white dark:text-neutral-950 bg-neutral-950 dark:bg-white"
+								: "bg-neutral-50 dark:bg-neutral-900 hover:bg-neutral-100 dark:hover:bg-neutral-800 hover:text-neutral-950 dark:hover:text-white"
+						} active:opacity-75`}
 					>
 						{item.icon}
 					</button>

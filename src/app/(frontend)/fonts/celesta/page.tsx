@@ -114,7 +114,7 @@ export default function Page() {
 						</div>
 						<div className="flex justify-center border-y border-black/5 dark:border-white/5 divide-x divide-black/5 dark:divide-white/5">
 							<Link href="https://github.com/pprmint/MN-Celesta/tree/main/fonts" target="_blank">
-								<Button design="transparent" color="blue" noInitialPadding tabIndex={-1} size="large">
+								<Button design="transparent" color="blue"  tabIndex={-1} size="large">
 									<GitHub />
 									{t("CELESTA.Content.Download.github")}
 								</Button>

@@ -133,7 +133,7 @@ export default function Form() {
 						<div className="w-full border-y border-black/5 dark:border-white/5">
 							<div className="flex justify-center">
 								<Link href="https://bsky.app/profile/pprmint.de" target="_blank" rel="noopener noreferrer">
-									<Button noInitialPadding size="large" color="blue">
+									<Button size="large" color="blue">
 										<Bluesky />
 										@pprmint.de
 									</Button>

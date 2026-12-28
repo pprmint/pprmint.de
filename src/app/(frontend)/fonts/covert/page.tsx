@@ -113,7 +113,7 @@ export default function Page() {
 						<br />
 						<div className="flex border-y border-black/5 dark:border-white/5 justify-center">
 							<Link href="/api/download/file/MNC0.3.zip" download target="_blank">
-								<Button design="transparent" color="red" tabIndex={-1} size="large" noInitialPadding>
+								<Button design="transparent" color="red" tabIndex={-1} size="large">
 									<Download />
 									{t("COMMON.download")}
 								</Button>

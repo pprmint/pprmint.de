@@ -118,39 +118,8 @@ export default function Page() {
 			</section>
 			<section id="buttons" className="w-full flex flex-col gap-6 pb-40 flex-wrap">
 				<h2>Buttons</h2>
-				<h3>Regular (transparent)</h3>
-				<div className="flex gap-3 flex-wrap">
-					<Button>Button</Button>
-					<Button color="red">Button</Button>
-					<Button color="yellow">Button</Button>
-					<Button color="green">Button</Button>
-					<Button color="blue">Button</Button>
-					<Button color="violet">Button</Button>
-					<Button disabled>Button</Button>
-				</div>
-				<h3>Semi-transparent</h3>
-				<div className="flex gap-3 flex-wrap">
-					<Button design="semi-transparent">Button</Button>
-					<Button design="semi-transparent" color="red">
-						Button
-					</Button>
-					<Button design="semi-transparent" color="yellow">
-						Button
-					</Button>
-					<Button design="semi-transparent" color="green">
-						Button
-					</Button>
-					<Button design="semi-transparent" color="blue">
-						Button
-					</Button>
-					<Button design="semi-transparent" color="violet">
-						Button
-					</Button>
-					<Button design="semi-transparent" disabled>
-						Button
-					</Button>
-				</div>
-				<h3>Filled</h3>
+				<h3>Regular size</h3>
+				<h4>Filled</h4>
 				<div className="flex gap-3 flex-wrap">
 					<Button design="filled">Button</Button>
 					<Button design="filled" color="red">
@@ -172,7 +141,29 @@ export default function Page() {
 						Button
 					</Button>
 				</div>
-				<h3>Outlined</h3>
+				<h4>Semi-transparent</h4>
+				<div className="flex gap-3 flex-wrap">
+					<Button design="semi-transparent">Button</Button>
+					<Button design="semi-transparent" color="red">
+						Button
+					</Button>
+					<Button design="semi-transparent" color="yellow">
+						Button
+					</Button>
+					<Button design="semi-transparent" color="green">
+						Button
+					</Button>
+					<Button design="semi-transparent" color="blue">
+						Button
+					</Button>
+					<Button design="semi-transparent" color="violet">
+						Button
+					</Button>
+					<Button design="semi-transparent" disabled>
+						Button
+					</Button>
+				</div>
+				<h4>Outlined</h4>
 				<div className="flex gap-3 flex-wrap">
 					<Button design="outlined">Button</Button>
 					<Button design="outlined" color="red">
@@ -191,6 +182,126 @@ export default function Page() {
 						Button
 					</Button>
 					<Button design="outlined" disabled>
+						Button
+					</Button>
+				</div>
+				<h4>Transparent</h4>
+				<div className="flex gap-3 flex-wrap">
+					<Button design="transparent">Button</Button>
+					<Button design="transparent" color="red">
+						Button
+					</Button>
+					<Button design="transparent" color="yellow">
+						Button
+					</Button>
+					<Button design="transparent" color="green">
+						Button
+					</Button>
+					<Button design="transparent" color="blue">
+						Button
+					</Button>
+					<Button design="transparent" color="violet">
+						Button
+					</Button>
+					<Button design="transparent" disabled>
+						Button
+					</Button>
+				</div>
+
+				<h3>Large size</h3>
+				<h4>Filled</h4>
+				<div className="flex gap-3 flex-wrap">
+					<Button size="large" design="filled">
+						Button
+					</Button>
+					<Button size="large" design="filled" color="red">
+						Button
+					</Button>
+					<Button size="large" design="filled" color="yellow">
+						Button
+					</Button>
+					<Button size="large" design="filled" color="green">
+						Button
+					</Button>
+					<Button size="large" design="filled" color="blue">
+						Button
+					</Button>
+					<Button size="large" design="filled" color="violet">
+						Button
+					</Button>
+					<Button size="large" design="filled" disabled>
+						Button
+					</Button>
+				</div>
+				<h4>Semi-transparent</h4>
+				<div className="flex gap-3 flex-wrap">
+					<Button size="large" design="semi-transparent">
+						Button
+					</Button>
+					<Button size="large" design="semi-transparent" color="red">
+						Button
+					</Button>
+					<Button size="large" design="semi-transparent" color="yellow">
+						Button
+					</Button>
+					<Button size="large" design="semi-transparent" color="green">
+						Button
+					</Button>
+					<Button size="large" design="semi-transparent" color="blue">
+						Button
+					</Button>
+					<Button size="large" design="semi-transparent" color="violet">
+						Button
+					</Button>
+					<Button size="large" design="semi-transparent" disabled>
+						Button
+					</Button>
+				</div>
+				<h4>Outlined</h4>
+				<div className="flex gap-3 flex-wrap">
+					<Button size="large" design="outlined">
+						Button
+					</Button>
+					<Button size="large" design="outlined" color="red">
+						Button
+					</Button>
+					<Button size="large" design="outlined" color="yellow">
+						Button
+					</Button>
+					<Button size="large" design="outlined" color="green">
+						Button
+					</Button>
+					<Button size="large" design="outlined" color="blue">
+						Button
+					</Button>
+					<Button size="large" design="outlined" color="violet">
+						Button
+					</Button>
+					<Button size="large" design="outlined" disabled>
+						Button
+					</Button>
+				</div>
+				<h4>Transparent</h4>
+				<div className="flex gap-3 flex-wrap">
+					<Button size="large" design="transparent">
+						Button
+					</Button>
+					<Button size="large" design="transparent" color="red">
+						Button
+					</Button>
+					<Button size="large" design="transparent" color="yellow">
+						Button
+					</Button>
+					<Button size="large" design="transparent" color="green">
+						Button
+					</Button>
+					<Button size="large" design="transparent" color="blue">
+						Button
+					</Button>
+					<Button size="large" design="transparent" color="violet">
+						Button
+					</Button>
+					<Button size="large" design="transparent" disabled>
 						Button
 					</Button>
 				</div>
@@ -232,42 +343,6 @@ export default function Page() {
 					<Checkbox large checked color="blue" />
 					<Checkbox large checked color="violet" />
 					<Checkbox large checked disabled />
-				</div>
-				<div className="flex gap-3">
-					<Checkbox border />
-					<Checkbox border color="red" />
-					<Checkbox border color="yellow" />
-					<Checkbox border color="green" />
-					<Checkbox border color="blue" />
-					<Checkbox border color="violet" />
-					<Checkbox border disabled />
-				</div>
-				<div className="flex gap-3">
-					<Checkbox border checked />
-					<Checkbox border checked color="red" />
-					<Checkbox border checked color="yellow" />
-					<Checkbox border checked color="green" />
-					<Checkbox border checked color="blue" />
-					<Checkbox border checked color="violet" />
-					<Checkbox border checked disabled />
-				</div>
-				<div className="flex gap-3">
-					<Checkbox border large />
-					<Checkbox border large color="red" />
-					<Checkbox border large color="yellow" />
-					<Checkbox border large color="green" />
-					<Checkbox border large color="blue" />
-					<Checkbox border large color="violet" />
-					<Checkbox border large disabled />
-				</div>
-				<div className="flex gap-3">
-					<Checkbox border large checked />
-					<Checkbox border large checked color="red" />
-					<Checkbox border large checked color="yellow" />
-					<Checkbox border large checked color="green" />
-					<Checkbox border large checked color="blue" />
-					<Checkbox border large checked color="violet" />
-					<Checkbox border large checked disabled />
 				</div>
 			</section>
 		</main>

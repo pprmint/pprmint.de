@@ -17,7 +17,7 @@ const code = `<a href="https://pprmint.de">
 export default function Buttons({ buttons }: { buttons: PaginatedDocs<ButtonType> }) {
 	const t = useTranslations();
 	return (
-		<div className="flex justify-center">
+		<div className="flex justify-center flex-wrap">
 			<Dialog.Root>
 				<Dialog.Trigger>
 					<Image

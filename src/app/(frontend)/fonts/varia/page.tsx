@@ -189,7 +189,7 @@ export default function Page() {
 						</div>
 						<div className="flex border-y border-black/5 dark:border-white/5 justify-center">
 							<Link href="/api/download/file/MNVaria_0.017.zip" download target="_blank">
-								<Button design="transparent" color="green" tabIndex={-1} size="large" noInitialPadding>
+								<Button design="transparent" color="green" tabIndex={-1} size="large">
 									<Download />
 									{t("COMMON.download")}
 								</Button>

@@ -50,8 +50,8 @@ export default function Mina() {
 			setTimeout(() => {
 				setClicks(0);
 				setPhase("idle");
-			}, 4000);
-		}, 5000);
+			}, 3000);
+		}, 4000);
 
 		return () => clearTimeout(timeout);
 	}, [clicks, phase]);

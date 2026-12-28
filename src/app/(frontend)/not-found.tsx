@@ -138,7 +138,7 @@ export default function NotFound() {
 								className="mt-6 h-12 border-y border-black/5 dark:border-white/5"
 							>
 								<Link href="/" className="block w-fit mx-auto">
-									<Button size="large" noInitialPadding>
+									<Button size="large">
 										<span>{t("Content.returnHome")}</span>
 										<div className="relative size-5 overflow-clip duration-0">
 											<ArrowRight width={20} height={20} className="absolute group-hover:translate-x-full" />

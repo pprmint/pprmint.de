@@ -5,15 +5,13 @@ interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
 	size?: "regular" | "large" | "full" | "grow";
 	color?: "red" | "yellow" | "green" | "blue" | "violet" | "neutral";
 	design?: "filled" | "semi-transparent" | "transparent" | "outlined";
-	noInitialPadding?: boolean;
 	align?: "left" | "center" | "right";
 }
 
 export default function Button({
 	size = "regular",
 	color = "neutral",
-	design = "transparent",
-	noInitialPadding,
+	design = "filled",
 	align = "left",
 	children,
 	...rest
@@ -27,7 +25,7 @@ export default function Button({
 					? "h-9 w-full"
 					: "h-9 w-max";
 	const padding =
-		size === "large" ? (noInitialPadding ? "hover:px-5" : "px-5") : noInitialPadding ? "hover:px-4" : "px-4";
+		size === "large" ? "px-5" : "px-4";
 	const styles = rest.disabled
 		? design === "filled"
 			? "bg-black/5 text-black/25 dark:bg-white/5 dark:text-white/25"
@@ -64,18 +62,18 @@ export default function Button({
 										"text-neutral-950 dark:text-white hover:text-white dark:hover:text-neutral-950 bg-black/5 dark:bg-white/5 hover:bg-neutral-950 dark:hover:bg-white active:bg-neutral-800 dark:active:bg-neutral-100"
 				: design === "outlined"
 					? color === "red"
-						? "ring-1 ring-inset ring-red/10 hover:ring-red text-red-600 dark:text-red hover:bg-red/10 active:bg-red/20 active:ring-4 active:ring-transparent"
+						? "ring-1 ring-inset ring-red/10 hover:ring-red text-red-600 dark:text-red hover:bg-red/10 active:bg-red/20"
 						: color === "yellow"
-							? "ring-1 ring-inset ring-yellow/10 hover:ring-yellow text-yellow-600 dark:text-yellow hover:bg-yellow/10 active:bg-yellow/20 active:ring-4 active:ring-transparent"
+							? "ring-1 ring-inset ring-yellow/10 hover:ring-yellow text-yellow-600 dark:text-yellow hover:bg-yellow/10 active:bg-yellow/20"
 							: color === "green"
-								? "ring-1 ring-inset ring-green/10 hover:ring-green text-green-600 dark:text-green hover:bg-green/10 active:bg-green/20 active:ring-4 active:ring-transparent"
+								? "ring-1 ring-inset ring-green/10 hover:ring-green text-green-600 dark:text-green hover:bg-green/10 active:bg-green/20"
 								: color === "blue"
-									? "ring-1 ring-inset ring-blue/10 hover:ring-blue text-blue-600 dark:text-blue hover:bg-blue/10 active:bg-blue/20 active:ring-4 active:ring-transparent"
+									? "ring-1 ring-inset ring-blue/10 hover:ring-blue text-blue-600 dark:text-blue hover:bg-blue/10 active:bg-blue/20"
 									: color === "violet"
-										? "ring-1 ring-inset ring-violet/10 hover:ring-violet text-violet-600 dark:text-violet hover:bg-violet/10 active:bg-violet/20 active:ring-4 active:ring-transparent"
+										? "ring-1 ring-inset ring-violet/10 hover:ring-violet text-violet-600 dark:text-violet hover:bg-violet/10 active:bg-violet/20"
 										: color === "neutral" &&
-											"ring-1 ring-inset ring-black/5 dark:ring-white/5 hover:ring-neutral-950 dark:hover:ring-white text-neutral-950 dark:text-white hover:bg-black/5 dark:hover:bg-white/5 active:bg-black/10 dark:active:bg-white/10 active:ring-4 active:ring-transparent dark:active:ring-transparent"
-					: design === "transparent" && (size === "regular" || size === "grow")
+											"ring-1 ring-inset ring-black/5 dark:ring-white/5 hover:ring-neutral-950 dark:hover:ring-white text-neutral-950 dark:text-white hover:bg-black/5 dark:hover:bg-white/5 active:bg-black/10 dark:active:bg-white/10"
+					: design === "transparent"
 						? color === "red"
 							? "text-red-600 dark:text-red hover:bg-red/10 active:bg-red/20"
 							: color === "yellow"
@@ -104,11 +102,11 @@ export default function Button({
 		<button
 			className={`group relative flex gap-3 items-center ${
 				align === "center" ? "justify-center" : align === "right" ? "justify-end" : ""
-			} ${size === "regular" || size === "grow" ? "duration-100" : "duration-200 font-medium"} ease-out ${padding} ${
+			} ${size === "regular" || size === "grow" ? "duration-150 rounded-sm" : "duration-75 rounded-md font-medium"} ease-out ${padding} ${
 				!rest.disabled && "hover:cursor-pointer"
-			} ${!rest.disabled && design !== "transparent" && "hover:shadow-xs"} ${
-				rest.disabled && "pointer-events-none"
-			} select-none active:duration-50 ${buttonSize} ${styles} overflow-hidden`}
+			} ${
+				rest.disabled && "cursor-not-allowed"
+			} select-none hover:duration-0 ${buttonSize} ${styles} overflow-hidden`}
 			{...rest}
 		>
 			{children}

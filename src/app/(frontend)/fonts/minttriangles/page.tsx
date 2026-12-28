@@ -132,7 +132,7 @@ export default async function Page() {
 							download
 							target="_blank"
 						>
-							<Button color="violet" tabIndex={-1} design="transparent" size="large" noInitialPadding>
+							<Button color="violet" tabIndex={-1} design="transparent" size="large">
 								<Download />
 								{t("Content.Download.button")}
 							</Button>

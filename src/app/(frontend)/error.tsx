@@ -27,7 +27,7 @@ export default function Error({
               <div className="text-xs mt-3">Code: {error.digest}</div>
             )}
           </div>
-          <Button noInitialPadding color="red" onClick={() => reset()}>
+          <Button color="red" onClick={() => reset()}>
             <RotateCw />
             Retry
           </Button>

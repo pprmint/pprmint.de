@@ -232,7 +232,7 @@ export default async function Page({
 						<div className="w-full border-y border-black/5 dark:border-white/5">
 							<div className="flex justify-center">
 								<Link href="https://discord.gg/nTbPhkvrXp" target="_blank" rel="noopener noreferrer">
-									<Button noInitialPadding size="large" color="green">
+									<Button size="large" color="green">
 										<Discord />
 										{t("Content.Discord.button")}
 									</Button>

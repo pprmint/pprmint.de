@@ -12,19 +12,16 @@ export default function LocaleSwitch() {
 		<Tooltip text={currentLocale === "en" ? "Sprache wechseln" : "Switch language"}>
 			<button
 				onClick={() => setUserLocale(otherLocale!)}
-				className="group relative flex border border-black/5 dark:border-white/5 active:duration-75 active:opacity-75 "
+				className="group relative flex gap-px active:opacity-75 rounded-sm overflow-clip"
 			>
-				<div
-					className={`absolute inset-y-0 bg-black/5 dark:bg-white/5 ${currentLocale === "en" ? "left-0 right-1/2" : "left-1/2 right-0"} duration-100 ease-out`}
-				/>
 				{locales.map((locale) => (
 					<div
 						key={locale}
 						className={`relative inline-flex justify-center text-sm w-9 h-6.75 leading-6.75 ${
 							currentLocale === locale
-								? "text-neutral-950 dark:text-white group-hover:text-inherit"
-								: "group-hover:text-neutral-950 dark:group-hover:text-white"
-						} duration-100 uppercase`}
+								? "text-white dark:text-neutral-950 bg-neutral-950 dark:bg-white font-medium"
+								: "bg-neutral-50 dark:bg-neutral-900 group-hover:bg-neutral-100 dark:group-hover:bg-neutral-800 group-hover:text-neutral-950 dark:group-hover:text-white"
+						} uppercase`}
 					>
 						{locale}
 					</div>

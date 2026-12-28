@@ -86,7 +86,7 @@ export default function Page() {
 						</div>
 						<div className="flex border-y border-black/5 dark:border-white/5 justify-center">
 							<Link className="flex w-max mx-auto" href="/api/download/file/mintsans_2.0.zip" download target="_blank">
-								<Button design="transparent" color="green" tabIndex={-1} size={"large"} noInitialPadding>
+								<Button design="transparent" color="green" tabIndex={-1} size={"large"} >
 									<Download />
 									{t("COMMON.download")}
 								</Button>
