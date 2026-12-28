@@ -106,7 +106,7 @@ function Filters(props: {
 					/>
 				</div>
 				<div className="flex items-center gap-2 h-9 pl-2 pr-3 w-full xl:w-max border-b sm:border-b-0 border-black/5 dark:border-white/5">
-					<Checkbox border id="refs" checked={refs} onCheckedChange={handleRefs} />
+					<Checkbox id="refs" checked={refs} onCheckedChange={handleRefs} />
 					<label htmlFor="refs">{t("Content.Artworks.Filters.reference")}</label>
 				</div>
 			

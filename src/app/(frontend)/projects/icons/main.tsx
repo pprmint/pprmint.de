@@ -235,7 +235,7 @@ export default function Main() {
 					</div>
 					<div className="border-b lg:border-t border-black/5 dark:border-white/5">
 						<div className="inline-flex items-center whitespace-nowrap gap-2 h-9 px-2 w-full">
-							<Checkbox border checked={large} onCheckedChange={() => setLarge(!large)} id="large" />
+							<Checkbox checked={large} onCheckedChange={() => setLarge(!large)} id="large" />
 							<label htmlFor="large">{t("ICONS.Content.largeIcons")}</label>
 						</div>
 					</div>
