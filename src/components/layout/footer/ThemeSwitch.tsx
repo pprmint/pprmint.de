@@ -15,7 +15,7 @@ function ThemeSwitch() {
 	const t = useTranslations("FOOTER.Theme");
 
 	return (
-		<div className="group relative flex gap-px w-max rounded-sm overflow-clip">
+		<div className="group relative flex gap-px w-max">
 			{[
 				{ name: "dark", icon: <Moon /> },
 				{
@@ -32,15 +32,16 @@ function ThemeSwitch() {
 					),
 				},
 				{ name: "light", icon: <Sun /> },
-			].map((item) => (
+			].map((item, i) => (
 				<Tooltip key={item.name} text={t(item.name)}>
 					<button
 						onClick={() => setTheme(item.name)}
-						className={`relative p-1.5 ${
-							theme === item.name
-								? "text-white dark:text-neutral-950 bg-neutral-950 dark:bg-white"
-								: "bg-neutral-50 dark:bg-neutral-900 hover:bg-neutral-100 dark:hover:bg-neutral-800 hover:text-neutral-950 dark:hover:text-white"
-						} active:opacity-75`}
+						className={`relative p-1.5 ${i === 0 ? "rounded-l-sm" : i === 2 && "rounded-r-sm"}
+							${
+								theme === item.name
+									? "text-white dark:text-neutral-950 bg-neutral-950 dark:bg-white"
+									: "bg-neutral-50 dark:bg-neutral-900 hover:bg-neutral-100 dark:hover:bg-neutral-800 hover:text-neutral-950 dark:hover:text-white"
+							} active:opacity-75`}
 					>
 						{item.icon}
 					</button>

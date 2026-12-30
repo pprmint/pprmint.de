@@ -55,7 +55,7 @@ export default function DesktopNav({ items }: { items: NavItem[] }) {
 				))}
 				<NavigationMenu.Indicator className="top-4 h-8 w-full bg-current/7 transition-[width,transform_300ms_var(--ease-out-expo)] data-[state=hidden]:animate-fade-out data-[state=visible]:animate-fade-in rounded-full pointer-events-none" />
 			</NavigationMenu.List>
-			<NavigationMenu.Viewport className="absolute top-15.75 right-0 h-(--radix-navigation-menu-viewport-height) origin-top overflow-hidden rounded-md bg-white dark:bg-neutral-950 box-content border border-neutral-50 dark:border-neutral-900 transition-[width,height] duration-300 ease-out-expo data-[state=closed]:animate-scale-down data-[state=open]:animate-scale-up w-[var(--radix-navigation-menu-viewport-width)]" />
+			<NavigationMenu.Viewport className="absolute top-15.75 right-0 h-(--radix-navigation-menu-viewport-height) origin-top overflow-hidden rounded-md bg-white dark:bg-neutral-950 box-content border border-neutral-50 dark:border-neutral-900 transition-[width,height] duration-300 ease-out-expo data-[state=closed]:animate-scale-down data-[state=open]:animate-scale-up w-[var(--radix-navigation-menu-viewport-width)] shadow-lg shadow-neutral-950/25" />
 		</NavigationMenu.Root>
 	);
 }

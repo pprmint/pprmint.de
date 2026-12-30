@@ -21,7 +21,7 @@ export default function Links() {
 				href={link.href}
 				target="_blank"
 				rel="noopener noreferrer"
-				className="p-2 flex items-center justify-center rounded-full hover:bg-black/5 dark:hover:bg-white/5 duration-100 active:duration-75 active:opacity-75"
+				className="p-2 flex items-center justify-center rounded-full hover:text-neutral-950 dark:hover:text-white hover:bg-neutral-50 dark:hover:bg-neutral-900 active:bg-neutral-100 dark:active:bg-neutral-800 duration-100 hover:duration-0"
 			>
 				{link.icon}
 			</Link>

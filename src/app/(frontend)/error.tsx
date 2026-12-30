@@ -5,40 +5,24 @@ import WarningCircle from "@/icons/WarningCircle";
 import RotateCw from "@/icons/RotateCw";
 import MinaOuch from "@public/assets/mina_ouch.webp";
 
-export default function Error({
-  error,
-  reset,
-}: {
-  error: Error & { digest?: string };
-  reset: () => void;
-}) {
-  return (
-    <div className="max-w-8xl mx-auto sm:px-6 md:px-9 lg:px-12 xl:px-20">
-      <div className="flex items-center justify-center min-h-[calc(100vh-96px)] sm:border-x border-x-black/5 dark:border-x-white/5 ">
-        <div className="grow h-px bg-linear-to-r from-black/5 dark:from-white/5 to-red" />
-        <div className="relative flex flex-col p-6 md:p-9 w-full md:max-w-3xl mx-auto border border-red bg-white dark:bg-neutral-950">
-          <div className="mb-6">
-            <h1 className="text-3xl">
-              <WarningCircle className="fill-red size-7.5 inline mb-[0.275rem] mr-3" />
-              {error.name}
-            </h1>
-            <p>{error.message}</p>
-            {error.digest && (
-              <div className="text-xs mt-3">Code: {error.digest}</div>
-            )}
-          </div>
-          <Button color="red" onClick={() => reset()}>
-            <RotateCw />
-            Retry
-          </Button>
-          <Image
-            src={MinaOuch}
-            alt=""
-            className="w-20 h-auto absolute bottom-0 right-0"
-          />
-        </div>
-        <div className="grow h-px bg-linear-to-l from-black/5 dark:from-white/5 to-red" />
-      </div>
-    </div>
-  );
+export default function Error({ error, reset }: { error: Error & { digest?: string }; reset: () => void }) {
+	return (
+		<div className="flex items-center justify-center min-h-screen">
+			<div className="relative w-max min-w-md md:max-w-3xl">
+				<div className="flex items-center gap-4 w-full px-5 py-3 bg-red-100 dark:bg-red-900 rounded-t-xl">
+					<WarningCircle className="size-7.5 fill-red" />
+					<h1 className="text-2xl pb-0 mt-0.5">{error.name}</h1>
+				</div>
+				<div className="p-6 pt-4 bg-red-50 dark:bg-red-950 rounded-b-xl">
+					<p className="text-neutral-950 dark:text-white">{error.message}</p>
+					{error.digest && <div className="text-xs mt-3 mb-3">Code: {error.digest}</div>}
+					<Button color="red" onClick={() => reset()}>
+						<RotateCw />
+						Retry
+					</Button>
+				</div>
+				<Image src={MinaOuch} alt="" className="w-20 h-auto absolute bottom-0 right-0" />
+			</div>
+		</div>
+	);
 }

@@ -18,13 +18,13 @@ export default function Button({
 }: React.PropsWithChildren<ButtonProps>) {
 	const buttonSize =
 		size === "full"
-			? "size-full text-lg"
+			? "size-full"
 			: size === "large"
-				? "h-11 w-max text-lg"
+				? "h-10 w-max"
 				: size === "grow"
-					? "h-9 w-full"
-					: "h-9 w-max";
-	const padding = size === "large" ? "px-5" : "px-4";
+					? "h-8 w-full"
+					: "h-8 w-max";
+	const padding = size === "large" ? "px-4" : "px-3.5";
 	const styles = rest.disabled
 		? design === "filled"
 			? "bg-black/5 text-black/25 dark:bg-white/5 dark:text-white/25"
@@ -99,7 +99,7 @@ export default function Button({
 												"text-neutral-950 dark:text-white hover:text-white dark:hover:text-neutral-950 hover:bg-neutral-950 dark:hover:bg-white active:bg-neutral-800 dark:active:bg-neutral-200";
 	return (
 		<button
-			className={`group relative active:shadow-inner ${size === "regular" || size === "grow" ? "rounded-sm" : "duration-150 rounded-md"} ease-out ${padding} ${
+			className={`group relative active:shadow-inner ${size === "regular" || size === "grow" ? "rounded-sm text-sm" : "duration-150 rounded-md"} ease-out ${padding} ${
 				!rest.disabled && "hover:cursor-pointer"
 			} ${
 				rest.disabled && "cursor-not-allowed"
@@ -107,7 +107,7 @@ export default function Button({
 			{...rest}
 		>
 			<div
-				className={`flex gap-3 items-center ${
+				className={`flex ${size === "regular" ? "gap-3" : "gap-3.5"} items-center ${
 					align === "center" ? "justify-center" : align === "right" ? "justify-end" : ""
 				}`}
 			>
