@@ -104,12 +104,12 @@ export default async function GallerySuspense({
 	});
 
 	return (
-		<div className="sm:border-x border-black/5 dark:border-white/5">
+		<div>
 			{artworks !== null && (
 				<>
-					<div className="sm:grid sm:grid-cols-2 lg:flex w-full border-t border-black/5 dark:border-white/5">
+					<div className="grid sm:grid-cols-2 lg:flex w-full gap-1 items-center">
 						<Filters refs={refs} artist={artist} artists={artists} outfit={outfit} outfits={outfits} />
-						<div className="ml-auto sm:border-l border-black/5 dark:border-white/5">
+						<div className="ml-auto">
 							<Stats />
 						</div>
 					</div>

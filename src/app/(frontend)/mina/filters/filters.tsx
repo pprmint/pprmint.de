@@ -77,7 +77,7 @@ function Filters(props: {
 	return (
 		<>
 
-				<div className="flex w-full xl:w-64 border-b lg:border-b-0 sm:border-r border-black/5 dark:border-white/5">
+				<div className="flex w-full xl:w-64">
 					<Select
 						label={t("Content.Artworks.Filters.artist")}
 						selected={{
@@ -91,7 +91,7 @@ function Filters(props: {
 						options={props.artists.docs.map((artist) => ({ value: artist.slug, label: artist.name }))}
 					/>
 				</div>
-				<div className="flex w-full xl:w-64 border-b lg:border-b-0 lg:border-r border-black/5 dark:border-white/5">
+				<div className="flex w-full xl:w-64">
 					<Select
 						label={t("Content.Artworks.Filters.outfit")}
 						selected={{
@@ -105,9 +105,9 @@ function Filters(props: {
 						options={props.outfits.docs.map((outfit) => ({ value: outfit.slug, label: outfit.name }))}
 					/>
 				</div>
-				<div className="flex items-center gap-2 h-9 pl-2 pr-3 w-full xl:w-max border-b sm:border-b-0 border-black/5 dark:border-white/5">
+				<div className="flex items-center gap-2 pl-2 pr-3 w-full xl:w-max border-b sm:border-b-0 border-black/5 dark:border-white/5">
 					<Checkbox id="refs" checked={refs} onCheckedChange={handleRefs} />
-					<label htmlFor="refs">{t("Content.Artworks.Filters.reference")}</label>
+					<label htmlFor="refs" className="text-sm">{t("Content.Artworks.Filters.reference")}</label>
 				</div>
 			
 		</>

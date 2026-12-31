@@ -21,7 +21,7 @@ export default function Page() {
 			<Title title={t("PROJECTS.Head.title")} description={t("PROJECTS.Head.description")} />
 			<main className="max-w-8xl mx-auto sm:px-6 md:px-9 lg:px-12 xl:px-20">
 				<Grid />
-				<section className="text-center sm:border-x border-black/5 dark:border-white/5 pt-9 lg:pt-16 xl:pt-48">
+				<section className="text-center pt-9 lg:pt-16 xl:pt-48">
 					<div className="px-6 xl:px-9">
 						<h2>
 							{t("PROJECTS.Fonts.heading")}

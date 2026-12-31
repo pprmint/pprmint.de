@@ -97,7 +97,7 @@ export default function Page() {
 				</div>
 			</Title>
 			<main className="max-w-8xl mx-auto sm:px-6 md:px-9 lg:px-12 xl:px-20">
-				<section className="pt-20 md:pt-32 xl:pt-40 px-6 xl:px-9 sm:border-x border-black/5 dark:border-white/5">
+				<section className="pt-20 md:pt-32 xl:pt-40 px-6 xl:px-9">
 					<h2>
 						{t("Content.About.heading")}
 						<span className="text-yellow">.</span>
@@ -117,7 +117,7 @@ export default function Page() {
 					</p>
 					<p>{t("Content.About.text6")}</p>
 				</section>
-				<section className="pt-20 md:pt-32 xl:pt-40 px-6 xl:px-9 sm:border-x border-black/5 dark:border-white/5">
+				<section className="pt-20 md:pt-32 xl:pt-40 px-6 xl:px-9">
 					<h2>
 						{t("Content.Credits.heading")}
 						<span className="text-yellow">.</span>
@@ -141,7 +141,7 @@ export default function Page() {
 					</Link>
 					<p>{t("Content.Credits.vanillaTweaks")}</p>
 				</section>
-				<section className="pt-20 md:pt-32 xl:pt-40 px-6 xl:px-9 sm:border-x border-black/5 dark:border-white/5">
+				<section className="pt-20 md:pt-32 xl:pt-40 px-6 xl:px-9">
 					<h2>
 						{t("Content.MayContainMistakes.heading")}
 						<span className="text-yellow">.</span>
@@ -154,7 +154,7 @@ export default function Page() {
 						),
 					})}
 				</section>
-				<section className="pt-20 md:pt-32 xl:pt-40 px-6 xl:px-9 sm:border-x border-black/5 dark:border-white/5 text-center">
+				<section className="pt-20 md:pt-32 xl:pt-40 px-6 xl:px-9 text-center">
 					<h2>
 						{t.rich("Content.Download.heading", {
 							accPunct: (mark) => <span className="accent-punctuation from-yellow">{mark}</span>,

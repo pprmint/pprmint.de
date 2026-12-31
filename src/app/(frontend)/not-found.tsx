@@ -83,7 +83,7 @@ export default function NotFound() {
 				</m.div>
 			</div>
 			<div className="w-full max-w-8xl sm:px-6 md:px-9 lg:px-12 xl:px-20 mx-auto">
-				<div className="h-screen w-full grid xl:grid-cols-2 sm:border-x border-black/5 dark:border-white/5 items-center">
+				<div className="h-screen w-full grid xl:grid-cols-2 items-center">
 					<div className="order-2 xl:order-1 relative size-full text-center flex flex-col xl:justify-center border-t xl:border-t-0 xl:border-r border-black/5 dark:border-white/5 bg-white/50 dark:bg-neutral-950/50">
 						<div className="grow xl:grow-0 py-6 xl:py-0">
 							<div className="px-6 xl:px-9">

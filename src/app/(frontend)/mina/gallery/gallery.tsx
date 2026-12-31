@@ -143,7 +143,7 @@ export default function Gallery({ artworks, page }: { artworks: PaginatedDocs<Mi
 			<IndeterminateLoader loading={pending} />
 			<div
 				ref={galleryRef}
-				className={`grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-6 p-1 border-y border-black/5 dark:border-white/5 ${pending && "opacity-50 saturate-0 pointer-events-none duration-200"}`}
+				className={`grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-6 gap-1 my-3 ${pending && "opacity-50 saturate-0 pointer-events-none duration-200"}`}
 			>
 				<AnimatePresence mode="popLayout">
 					<Dialog.Root open={open} onOpenChange={setOpen}>
@@ -154,28 +154,26 @@ export default function Gallery({ artworks, page }: { artworks: PaginatedDocs<Mi
 										<button
 											id={`mina-${index.toString()}`}
 											onClick={() => setSelectedArtwork(index)}
-											className="group relative w-full aspect-square bg-white dark:bg-neutral-950 outline -outline-offset-4 hover:outline-offset-0 outline-white/5 focus-visible:z-10 hover:bg-white dark:hover:bg-neutral-900 sm:hover:shadow-xl hover:z-10 active:shadow-none focus-visible:shadow-xl duration-150 ease-out-quart active:duration-50 cursor-pointer focus-visible:animate-pulse"
+											className="group relative w-full aspect-square bg-white dark:bg-neutral-950 hover:bg-white dark:hover:bg-neutral-900 sm:hover:shadow-xl hover:z-10 active:shadow-none focus-visible:shadow-xl duration-150 ease-out-quart active:duration-50 cursor-pointer focus-visible:animate-pulse"
 										>
 											<div
-												className="absolute inset-1 group-hover:inset-0 group-active:inset-1 duration-150 ease-out-quart active:duration-50 overflow-clip"
+												className="absolute inset-0 duration-150 ease-out-quart active:duration-50 overflow-clip"
 												style={{
 													backgroundImage:
 														'url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%202%202%22%3E%3Cpath%20d%3D%22M2%202V1H0V0h1v2z%22%20fill%3D%22%238881%22%3E%3C%2Fpath%3E%3C%2Fsvg%3E")',
 													backgroundSize: "10%",
 												}}
 											>
-												<div className="absolute -inset-1 group-hover:inset-0 group-active:-inset-1 duration-150 group-active:duration-50 ease-out-quart">
-													<Media
-														resource={artwork.poster ? artwork.poster : artwork.images[0].image}
-														size="sd"
-														className="relative size-full"
-														imgClassName="size-full object-cover"
-														unoptimized={!artwork.poster && artwork.unoptimized}
-													/>
-												</div>
+												<Media
+													resource={artwork.poster ? artwork.poster : artwork.images[0].image}
+													size="sd"
+													className="relative size-full"
+													imgClassName="size-full object-cover"
+													unoptimized={!artwork.poster && artwork.unoptimized}
+												/>
 											</div>
 											{artwork.nsfw && (
-												<div className="absolute inset-1 group-hover:inset-0 flex items-center justify-center text-neutral-950 dark:text-white backdrop-blur-md group-focus-visible:backdrop-blur-md bg-white/75 dark:bg-neutral-950/75 group-focus-visible:bg-transparent group-hover:opacity-0 duration-150 ease-out-quint pointer-events-none">
+												<div className="absolute inset-0 flex items-center justify-center text-neutral-950 dark:text-white backdrop-blur-md group-focus-visible:backdrop-blur-md bg-white/75 dark:bg-neutral-950/75 group-focus-visible:bg-transparent group-hover:opacity-0 duration-150 ease-out-quint pointer-events-none">
 													<EyeDisabled className="size-7.5 opacity-50" />
 												</div>
 											)}

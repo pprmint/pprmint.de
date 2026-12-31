@@ -36,7 +36,7 @@ export default function Announcements({ data }: { data: PaginatedDocs<Announceme
 
 	return (
 		<section className="w-full max-w-8xl sm:px-6 md:px-9 lg:px-12 xl:px-20 mx-auto overflow-x-clip">
-			<div className="text-center sm:border-x border-black/5 dark:border-white/5 pt-12 pb-3">
+			<div className="text-center pt-12 pb-3">
 				<h2>{t("Content.News.heading")}</h2>
 			</div>
 			<div className="grid grid-cols-2 border-x border-black/5 dark:border-white/5 items-center">

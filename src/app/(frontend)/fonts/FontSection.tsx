@@ -38,8 +38,8 @@ function FontSection(
 	}
 
 	return (
-		<section className="group sm:border-x border-b first:border-t border-black/5 dark:border-white/5 pb-6 md:pb-9">
-			<div className="flex w-full justify-between pl-6 md:pl-9 mb-3">
+		<section className="group border-b first:border-t border-neutral-50 dark:border-neutral-900 pb-6 md:pb-9">
+			<div className="flex w-full justify-between mb-3">
 				<Link
 					href={props.link}
 					target={props.link.startsWith("https://") ? "_blank" : "_self"}
@@ -48,12 +48,12 @@ function FontSection(
 				>
 					{props.name}
 				</Link>
-				<div className="flex h-max opacity-0 group-hover:opacity-100 duration-100 border-b border-black/5 dark:border-white/5">
+				<div className="flex h-max opacity-0 group-hover:opacity-100 duration-100 border-b border-neutral-50 dark:border-neutral-900">
 					<div className="hidden md:flex">
 						{props.variable
 							? props.styles.map((style, i) => (
 									<div
-										className="w-48 lg:w-72 xl:w-84 2xl:w-100 border-l border-black/5 dark:border-white/5"
+										className="w-48 lg:w-72 xl:w-84 2xl:w-100 border-l border-neutral-50 dark:border-neutral-900"
 										key={style.tag}
 									>
 										<Slider
@@ -72,7 +72,7 @@ function FontSection(
 									return total * style.steps.length;
 								}, 1) > 1 &&
 								props.styles.map((style, i) => (
-									<div key={style.tag} className="w-42 lg:w-58 border-l border-black/5 dark:border-white/5">
+									<div key={style.tag} className="w-42 lg:w-58 border-l border-neutral-50 dark:border-neutral-900">
 										<Select
 											label={t(`Axis.${style.tag}`)}
 											selected={{
@@ -89,7 +89,7 @@ function FontSection(
 										/>
 									</div>
 								))}
-						<div className="w-48 lg:w-72 xl:w-84 2xl:w-100 border-l border-black/5 dark:border-white/5">
+						<div className="w-48 lg:w-72 xl:w-84 2xl:w-100 border-l border-neutral-50 dark:border-neutral-900">
 							<Slider
 								label={t("size")}
 								value={size}
@@ -102,7 +102,7 @@ function FontSection(
 						</div>
 					</div>
 					{props.hasItalic && (
-						<div className="border-l border-black/5 dark:border-white/5">
+						<div className="border-l border-neutral-50 dark:border-neutral-900">
 							<Button design={italic ? "filled" : "transparent"} onClick={() => setItalic(!italic)}>
 								{locale === "de" ? <TextItalicGerman className="mx-auto" /> : <TextItalic className="mx-auto" />}
 								{t("Style.italic")}
@@ -113,7 +113,7 @@ function FontSection(
 			</div>
 			<div className="relative">
 				<div
-					className={`${props.font.className} min-h-30 px-6 md:px-9 mb-3 text-4xl md:text-6xl text-black dark:text-white outline-0 leading-tight`}
+					className={`${props.font.className} min-h-30 mb-3 text-4xl md:text-6xl text-black dark:text-white outline-0 leading-tight`}
 					spellCheck={false}
 					contentEditable="plaintext-only"
 					suppressContentEditableWarning
@@ -133,10 +133,8 @@ function FontSection(
 				>
 					{props.children}
 				</div>
-				<div className="absolute left-0 inset-y-0 bg-linear-to-r from-white dark:from-neutral-950 w-6 md:w-9" />
-				<div className="absolute right-0 inset-y-0 bg-linear-to-l from-white dark:from-neutral-950 w-6 md:w-9" />
 			</div>
-			<div className="flex gap-6 px-6 md:px-9 text-xs">
+			<div className="flex gap-6 text-xs">
 				<div>
 					{t(`Type.${props.variable ? "variable" : "static"}`)}
 					{props.variable && ` (${props.styles.map((style) => t(`Axis.${style.tag}`)).join(", ")})`}

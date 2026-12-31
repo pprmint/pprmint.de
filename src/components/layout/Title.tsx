@@ -39,7 +39,7 @@ export default function Title(
 			)}
 			{props.title && (
 				<div
-					className={`w-full max-w-8xl px-6 md:px-9 lg:px-12 xl:px-20 mx-auto ${props.children ? "mt-6 sm:mt-12" : "mt-28"} mb-12 sm:flex justify-between`}
+					className={`w-full px-6 md:px-9 lg:px-12 xl:px-20 mx-auto ${props.children ? "max-w-8xl mt-6 sm:mt-12" : "max-w-7xl mt-28"} mb-12 sm:flex justify-between`}
 				>
 					<h1 className={`relative pb-0 ${props.titleFont ? props.titleFont.className : MNVaria.className}`}>
 						{props.title}

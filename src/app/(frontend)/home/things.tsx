@@ -131,7 +131,7 @@ export default function Things() {
 	}
 	return (
 		<section className="relative w-full max-w-8xl sm:px-6 md:px-9 lg:px-12 xl:px-20 mx-auto">
-			<div className="grid grid-cols-2 xl:grid-cols-3 xl:grid-rows-2 border-y sm:border-x border-black/5 dark:border-white/5 w-full">
+			<div className="grid grid-cols-2 xl:grid-cols-3 xl:grid-rows-2 border-y w-full">
 				<Link
 					href="/fonts"
 					className="group relative col-span-2 xl:col-span-1 xl:order-3 p-6 xl:p-9 hover:bg-black/5 dark:hover:bg-white/5 duration-200 hover:duration-0"
@@ -180,8 +180,8 @@ export default function Things() {
 					className="aspect-video"
 				/>
 			</div>
-			<div className="h-9 lg:h-20 w-full sm:border-x border-black/5 dark:border-white/5" />
-			<div className="grid grid-cols-2 xl:grid-cols-3 xl:grid-rows-2 border-y sm:border-x border-black/5 dark:border-white/5 w-full">
+			<div className="h-9 lg:h-20 w-full" />
+			<div className="grid grid-cols-2 xl:grid-cols-3 xl:grid-rows-2 border-y w-full">
 				<Link
 					href="/photos"
 					className="group relative col-span-2 xl:col-span-1 p-6 xl:p-9 hover:bg-black/5 dark:hover:bg-white/5 duration-200 hover:duration-0"
@@ -230,8 +230,8 @@ export default function Things() {
 					className="aspect-3/2"
 				/>
 			</div>
-			<div className="h-9 lg:h-20 w-full sm:border-x border-black/5 dark:border-white/5" />
-			<div className="grid grid-cols-2 xl:grid-cols-3 xl:grid-rows-2 border-y sm:border-x border-black/5 dark:border-white/5 w-full">
+			<div className="h-9 lg:h-20 w-full" />
+			<div className="grid grid-cols-2 xl:grid-cols-3 xl:grid-rows-2 border-y w-full">
 				<Link
 					href="/graphics"
 					className="group relative col-span-2 xl:col-span-1 xl:order-1 p-6 xl:p-9 hover:bg-black/5 dark:hover:bg-white/5 duration-200 hover:duration-0"

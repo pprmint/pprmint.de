@@ -35,7 +35,7 @@ export default async function Page() {
 					/>
 				</div>
 			</Title>
-			<main className="max-w-8xl mx-auto sm:px-6 md:px-9 lg:px-12 xl:px-20 grid-cols-2 xl:grid">
+			<main className="max-w-8xl mx-auto sm:px-6 md:px-9 lg:px-12 xl:px-20">
 				<FontSection
 					name="MN Extrakt"
 					font={MNExtrakt}
