@@ -107,11 +107,9 @@ export default async function GallerySuspense({
 		<div>
 			{artworks !== null && (
 				<>
-					<div className="grid sm:grid-cols-2 lg:flex w-full gap-1 items-center">
+					<div className="px-3 sm:px-0 flex flex-wrap w-full gap-3 items-center">
 						<Filters refs={refs} artist={artist} artists={artists} outfit={outfit} outfits={outfits} />
-						<div className="ml-auto">
-							<Stats />
-						</div>
+						<Stats />
 					</div>
 					{artworks.docs.length == 0 ? <OutOfBounds /> : <Gallery artworks={artworks} page={p} />}
 					<Pagination page={p} pageCount={artworks.totalPages} />

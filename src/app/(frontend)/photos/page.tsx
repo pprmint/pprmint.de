@@ -24,9 +24,9 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ p
 	const t = await getTranslations("PHOTOS");
 	return (
 		<>
-			<Title title={t("Head.title")} description={t("Head.description")} accentColor="#d61010" foregroundColor="white">
+			<Title title={t("Head.title")} description={t("Head.description")} accentColor="#789e79" foregroundColor="white">
 				<div className="absolute inset-0 bg-neutral-950">
-					<FadingImage src="/api/assets/file/HEADER_photos.webp" fill alt="" className="object-cover"/>
+					<FadingImage src="/api/photos/file/DSC01241.webp" fill alt="" className="object-cover"/>
 				</div>
 			</Title>
 			<main className="w-full max-w-8xl sm:px-6 md:px-9 lg:px-12 xl:px-20 mx-auto">

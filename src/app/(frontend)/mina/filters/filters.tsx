@@ -76,40 +76,40 @@ function Filters(props: {
 
 	return (
 		<>
-
-				<div className="flex w-full xl:w-64">
-					<Select
-						label={t("Content.Artworks.Filters.artist")}
-						selected={{
-							value: String(props.artists.docs.find((i) => i.slug === props.artist)?.slug),
-							label:
-								props.artists.docs.find((i) => i.slug === props.artist)?.name ?? t("Content.Artworks.Filters.artist"),
-						}}
-						onValueChange={handleSelectArtist}
-						showClearButton={artistFilterActive}
-						onClear={handleClearArtist}
-						options={props.artists.docs.map((artist) => ({ value: artist.slug, label: artist.name }))}
-					/>
-				</div>
-				<div className="flex w-full xl:w-64">
-					<Select
-						label={t("Content.Artworks.Filters.outfit")}
-						selected={{
-							value: String(props.outfits.docs.find((i) => i.slug === props.outfit)?.slug),
-							label:
-								props.outfits.docs.find((i) => i.slug === props.outfit)?.name ?? t("Content.Artworks.Filters.outfit"),
-						}}
-						onValueChange={handleSelectOutfit}
-						showClearButton={outfitFilterActive}
-						onClear={handleClearOutfit}
-						options={props.outfits.docs.map((outfit) => ({ value: outfit.slug, label: outfit.name }))}
-					/>
-				</div>
-				<div className="flex items-center gap-2 pl-2 pr-3 w-full xl:w-max border-b sm:border-b-0 border-black/5 dark:border-white/5">
-					<Checkbox id="refs" checked={refs} onCheckedChange={handleRefs} />
-					<label htmlFor="refs" className="text-sm">{t("Content.Artworks.Filters.reference")}</label>
-				</div>
-			
+			<div className="flex w-full sm:w-1/2 lg:max-w-64">
+				<Select
+					label={t("Content.Artworks.Filters.artist")}
+					selected={{
+						value: String(props.artists.docs.find((i) => i.slug === props.artist)?.slug),
+						label:
+							props.artists.docs.find((i) => i.slug === props.artist)?.name ?? t("Content.Artworks.Filters.artist"),
+					}}
+					onValueChange={handleSelectArtist}
+					showClearButton={artistFilterActive}
+					onClear={handleClearArtist}
+					options={props.artists.docs.map((artist) => ({ value: artist.slug, label: artist.name }))}
+				/>
+			</div>
+			<div className="flex w-full sm:w-1/2 lg:max-w-64">
+				<Select
+					label={t("Content.Artworks.Filters.outfit")}
+					selected={{
+						value: String(props.outfits.docs.find((i) => i.slug === props.outfit)?.slug),
+						label:
+							props.outfits.docs.find((i) => i.slug === props.outfit)?.name ?? t("Content.Artworks.Filters.outfit"),
+					}}
+					onValueChange={handleSelectOutfit}
+					showClearButton={outfitFilterActive}
+					onClear={handleClearOutfit}
+					options={props.outfits.docs.map((outfit) => ({ value: outfit.slug, label: outfit.name }))}
+				/>
+			</div>
+			<div className="flex items-center gap-2 grow">
+				<Checkbox id="refs" checked={refs} onCheckedChange={handleRefs} />
+				<label htmlFor="refs" className="text-sm">
+					{t("Content.Artworks.Filters.reference")}
+				</label>
+			</div>
 		</>
 	);
 }
