@@ -11,7 +11,7 @@ export default async function OutfitRowSuspense() {
 	const outfits = await payload.find({
 		collection: "outfits",
 		where: {
-			references: { exists: true },
+			references: { exists: true, not_equals: [] },
 		},
 		pagination: false,
 		limit: undefined,
