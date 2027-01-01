@@ -14,14 +14,14 @@ export default function Error({ error, reset }: { error: Error & { digest?: stri
 					<h1 className="text-2xl pb-0 mt-0.5">{error.name}</h1>
 				</div>
 				<div className="p-6 pt-4 bg-red-50 dark:bg-red-950 rounded-b-xl">
-					<p className="text-neutral-950 dark:text-white">{error.message}</p>
+					<p className="text-neutral-950 dark:text-white mb-3">{error.message}</p>
 					{error.digest && <div className="text-xs mt-3 mb-3">Code: {error.digest}</div>}
 					<Button color="red" onClick={() => reset()}>
 						<RotateCw />
 						Retry
 					</Button>
 				</div>
-				<Image src={MinaOuch} alt="" className="w-20 h-auto absolute bottom-0 right-0" />
+				<Image src={MinaOuch} alt="" className="w-16 h-auto absolute bottom-0 right-0" />
 			</div>
 		</div>
 	);
