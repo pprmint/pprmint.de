@@ -1,4 +1,4 @@
-import Button from "@/components/ui/Button";
+import Button, { TestButton } from "@/components/ui/Button";
 import Checkbox from "@/components/ui/Checkbox";
 import VideoPlayer from "@/components/ui/VideoPlayer";
 import AudioPlayer from "@/components/ui/AudioPlayer";
@@ -118,6 +118,14 @@ export default function Page() {
 			</section>
 			<section id="buttons" className="w-full flex flex-col gap-6 pb-40 flex-wrap">
 				<h2>Buttons</h2>
+				<div className="grid grid-cols-2 w-max">
+					<div className="bg-white p-6">
+						<TestButton />
+					</div>
+					<div className="dark p-6 bg-neutral-950">
+						<TestButton />
+					</div>
+				</div>
 				<h3>Regular size</h3>
 				<h4>Filled</h4>
 				<div className="flex gap-3 flex-wrap">

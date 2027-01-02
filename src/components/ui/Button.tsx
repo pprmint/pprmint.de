@@ -17,13 +17,7 @@ export default function Button({
 	...rest
 }: React.PropsWithChildren<ButtonProps>) {
 	const buttonSize =
-		size === "full"
-			? "size-full"
-			: size === "large"
-				? "h-10 w-max"
-				: size === "grow"
-					? "h-8 w-full"
-					: "h-8 w-max";
+		size === "full" ? "size-full" : size === "large" ? "h-10 w-max" : size === "grow" ? "h-8 w-full" : "h-8 w-max";
 	const padding = size === "large" ? "px-4" : "px-3.5";
 	const styles = rest.disabled
 		? design === "filled"
@@ -113,6 +107,18 @@ export default function Button({
 			>
 				{children}
 			</div>
+		</button>
+	);
+}
+
+export function TestButton() {
+	return (
+		<button className="group relative bg-linear-to-b from-green to-green-700 rounded-sm border border-green-800 overflow-clip">
+			<div className="absolute -top-1.5 h-3 inset-x-0 bg-linear-to-t from-green via-transparent rounded-[100%]" />
+			<div className="px-3 h-7.5 border-y border-t-green border-b-green-700 rounded-sm flex items-center gap-3 text-white">
+				<div className="drop-shadow-xs drop-shadow-black/30 text-sm">Test Button</div>
+			</div>
+			<div className="absolute -bottom-2 h-4 inset-x-0 bg-green-600 rounded-[100%] blur-xs" />
 		</button>
 	);
 }

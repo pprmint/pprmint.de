@@ -1,5 +1,5 @@
 export default function GlowingSpinner() {
-	const segments = 5;
+	const segments = 7;
 	return (
 		<div className="size-16 -rotate-90">
 			<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
@@ -17,10 +17,10 @@ export default function GlowingSpinner() {
 							cy="16"
 							rx="11"
 							ry="11"
-							strokeWidth={2 - index * 0.225}
-							strokeDasharray={69}
+							strokeWidth={2 - index * 0.1}
+							strokeDasharray={66}
 							strokeDashoffset={73}
-							filter={`blur(${index * 0.3}px)`}
+							filter={`blur(${index * 0.15}px)`}
 						/>
 					</g>
 				))}
