@@ -9,6 +9,7 @@
 	--font-narrow: var(--font-basier-narrow);
 }
 
+/* Palette */
 @theme {
 	--color-neutral: #aaa;
 	--color-neutral-50: #eee;
@@ -87,14 +88,18 @@
 	--color-violet-800: #4a395f;
 	--color-violet-900: #2e2538;
 	--color-violet-950: #161318;
-
+}
+/* Fonts */
+@theme {
 	--font-din: DINish, Bahnschrift, D-DIN, Inter, Roboto, Helvetica, Arial, sans-serif;
 	--font-varia: "MN Varia WIP 0.017", "Avenir Next", Avenir, Helvetica, Arial, sans-serif;
 	--font-serif: "MN Celesta", "New York", "Roboto Slab", "Linux Libertine", Georgia, Times, serif;
 	--font-mintbit: Mintbit, "Roboto Mono", monospace;
 	--font-minttriangles: "Mint Triangles", monospace;
 	--font-mintsans: MintSans, sans-serif;
-
+}
+/* Animations */
+@theme {
 	--animate-accordion-slide-down: accordionSlideDown 0.4s cubic-bezier(0.5, 0, 0.1, 1);
 	@keyframes accordionSlideDown {
 		from {
@@ -491,8 +496,7 @@
 	}
 
 	--animate-focus-outline:
-		focusOutline 0.5s cubic-bezier(0.16, 1, 0.36, 1) both,
-		focusOutlinePulse 1.5s ease-out 0.5s alternate infinite;
+		focusOutline 0.5s cubic-bezier(0.16, 1, 0.36, 1) both, focusOutlinePulse 1.5s ease-out 0.5s alternate infinite;
 	@keyframes focusOutline {
 		from {
 			box-shadow: 0 0 0 5px var(--color-green);
@@ -515,7 +519,9 @@
 				0 0 4px var(--color-green);
 		}
 	}
-
+}
+/* Durations and easings */
+@theme {
 	--duration-25: 25ms;
 	--duration-50: 50ms;
 	--duration-250: 250ms;
@@ -548,7 +554,9 @@
 	--ease-in-out-circ: cubic-bezier(0.85, 0, 0.15, 1);
 	--ease-in-out-back: cubic-bezier(0.68, -0.6, 0.32, 1.6);
 	--ease-in-out-custom: cubic-bezier(0.5, 0, 0.1, 1);
-
+}
+/* Sizes and breakpoints */
+@theme {
 	--width-1\/2-screen: 50vw;
 	--width-1\/3-screen: 33.333333vw;
 	--width-2\/3-screen: 66.666667vw;
@@ -681,8 +689,6 @@
 	--max-height-5\/6-screen: 83.333333vh;
 
 	--breakpoint-3xl: 120rem;
-
-	--shadow-inner: inset 0 2px 3px rgba(0, 0, 0, 0.2);
 }
 
 @layer base {
@@ -758,24 +764,4 @@ img {
 
 p:not(:last-of-type) {
 	margin-bottom: 12px;
-}
-
-@media (prefers-reduced-motion: reduce) {
-	::view-transition-old(*),
-	::view-transition-new(*),
-	::view-transition-group(*) {
-		animation-duration: 0s !important;
-		animation-delay: 0s !important;
-	}
-}
-
-::view-transition-group(navbar) {
-	animation: none;
-	z-index: 90;
-}
-::view-transition-old(navbar) {
-	display: none;
-}
-::view-transition-new(navbar) {
-	animation: none;
 }
